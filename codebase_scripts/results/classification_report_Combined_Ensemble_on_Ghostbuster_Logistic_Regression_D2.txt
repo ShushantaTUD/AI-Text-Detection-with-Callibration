@@ -1,0 +1,23 @@
+Classification Report: Combined_Ensemble_on_Ghostbuster_Logistic_Regression_D2
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human     0.3341    0.7570    0.4636      1000
+AI-Generated     0.9576    0.7844    0.8624      7000
+
+    accuracy                         0.7810      8000
+   macro avg     0.6458    0.7707    0.6630      8000
+weighted avg     0.8797    0.7810    0.8126      8000
+
+
+Confusion Matrix:
+--------------------------------------------------------------------------------
+
+[[ 757  243]
+ [1509 5491]]
+
+                Predicted
+              Human  AI-Gen
+Actual Human     757    243
+       AI-Gen   1509   5491

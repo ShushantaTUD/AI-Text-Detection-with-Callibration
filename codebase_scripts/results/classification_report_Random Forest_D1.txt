@@ -1,0 +1,16 @@
+Classification Report for Random Forest_D1
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human       0.40      0.59      0.48      1000
+AI-Generated       0.94      0.87      0.90      7000
+
+    accuracy                           0.84      8000
+   macro avg       0.67      0.73      0.69      8000
+weighted avg       0.87      0.84      0.85      8000
+
+
+Confusion Matrix:
+[[ 592  408]
+ [ 899 6101]]

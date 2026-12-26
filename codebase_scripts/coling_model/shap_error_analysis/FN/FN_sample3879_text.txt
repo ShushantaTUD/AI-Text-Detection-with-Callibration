@@ -1,0 +1,9 @@
+================================================================================
+Sample #3879  |  Category: FN
+True Label: AI-Generated  |  Predicted: Human-Written  |  Confidence: 0.7496
+================================================================================
+
+performs a high jump and we see her score. gymnast is a top scorer.
+
+================================================================================
+Text length: 67 characters, 14 words

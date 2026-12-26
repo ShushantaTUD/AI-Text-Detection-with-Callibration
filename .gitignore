@@ -1,0 +1,16 @@
+# Large data and model files (over 10 MB), kept locally only
+/pan_clef_train.csv
+/pan_clef_test.csv
+/ghostbuster_dataset.csv
+/ghostbuster_essay_data_with_features.csv
+/ghostbuster_reuter_data_with_features.csv
+/ghostbuster_wp_with_features.csv
+/coling_train (1).csv
+/coling_test.csv
+/codebase_scripts/ghostbuster_dataset_filtered.csv
+/codebase_scripts/coling_model/shap.zip
+/datasets/COLING 2025/coling_test3000.csv
+/datasets/PAN CLEF/test.csv
+/notebook/Random_Forest_model.joblib
+/models/Best model for training COLING/RandomForest_final_model.pkl
+/models/model trained on optimal feature set of PAN CLEF/Random_Forest_model.joblib

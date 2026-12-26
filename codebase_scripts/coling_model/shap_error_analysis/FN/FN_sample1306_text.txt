@@ -1,0 +1,9 @@
+================================================================================
+Sample #1306  |  Category: FN
+True Label: AI-Generated  |  Predicted: Human-Written  |  Confidence: 0.6547
+================================================================================
+
+puts leaves in bags attached to a leaf catcher. The bag has one of the most powerful screwdrivers I've ever seen.
+
+================================================================================
+Text length: 113 characters, 21 words

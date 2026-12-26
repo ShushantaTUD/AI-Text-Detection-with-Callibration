@@ -1,0 +1,23 @@
+Classification Report: CrossAvg_SVM_on_Ghostbuster
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human     0.5337    0.5140    0.5237      1000
+AI-Generated     0.9309    0.9359    0.9334      7000
+
+    accuracy                         0.8831      8000
+   macro avg     0.7323    0.7249    0.7285      8000
+weighted avg     0.8813    0.8831    0.8822      8000
+
+
+Confusion Matrix:
+--------------------------------------------------------------------------------
+
+[[ 514  486]
+ [ 449 6551]]
+
+                Predicted
+              Human  AI-Gen
+Actual Human     514    486
+       AI-Gen    449   6551

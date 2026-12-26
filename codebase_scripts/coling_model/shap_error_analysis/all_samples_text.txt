@@ -1,0 +1,327 @@
+
+################################################################################
+#  FALSE POSITIVES  (Human text misclassified as AI)
+#  (5 samples)
+################################################################################
+
+────────────────────────────────────────────────────────────────────────────────
+[FP] Sample #6476  |  True: Human-Written  |  Pred: AI-Generated  |  Conf: 0.5010
+Words: 239  |  Chars: 1629
+────────────────────────────────────────────────────────────────────────────────
+Context: This paper presents a method which can be used to calculate models
+of the global solar corona from observational data. Aims: We present an
+optimization method for computing nonlinear magnetohydrostatic equilibria in
+spherical geometry with the aim to obtain self-consistent solutions for the
+coronal magnetic field, the coronal plasma density and plasma pressure using
+observational data as input. Methods: Our code for the self-consistent
+computation of the coronal magnetic fields and the coronal plasma solves the
+non-force-free magnetohydrostatic equilibria using an optimization method.
+Previous versions of the code have been used to compute non-linear force-free
+coronal magnetic fields from photospheric measurements in Cartesian and
+spherical geometry, and magnetostatic-equilibria in Cartesian geometry. We test
+our code with the help of a known analytic 3D equilibrium solution of the
+magnetohydrostatic equations. The detailed comparison between the numerical
+calculations and the exact equilibrium solutions is made by using magnetic
+field line plots, plots of density and pressure and some of the usual
+quantitative numerical comparison measures. Results: We find that the method
+reconstructs the equilibrium accurately, with residual forces of the order of
+the discretisation error of the analytic solution. The correlation with the
+reference solution is better than 99.9% and the magnetic energy is computed
+accurately with an error of <0.1%. Conclusions: We applied the method so far to
+an analytic test case. We are planning to use this method with real
+observational data as input as soon as possible.
+
+────────────────────────────────────────────────────────────────────────────────
+[FP] Sample #8154  |  True: Human-Written  |  Pred: AI-Generated  |  Conf: 0.7016
+Words: 220  |  Chars: 1161
+────────────────────────────────────────────────────────────────────────────────
+I think I've been here enough times that I should finally be giving it a rating. So far, I've pretty much only had fingers and fries combos. Three fingers is the right size if you're alone, unless you're super hungry. Five is a bit high unless you're sharing with a friend or two, Sometimes, they'll throw in an extra finger if they think that your pieces are a little small. I have to start with the fries. They are the best shoestring fries I've had anywhere. There's just something to the flavor that draws you in. Don't put ketchup on them though. I don't know why, but that destroys the flavor for me. You can dip them in sauces (see below). And of course, the chicken fingers are the main point of the restaurant. They are large. They are crunchy. They are tender. And they come with dry or wet sauces (note: get wet sauces on the side if you don't want to destroy the crunchy texture of the fingers). Come back multiple times and try many sauces. I have no darn clue why there isn't a lemon-lime soda option here. That's the only negative that I have to share. I would probably just get a small cup for water if I could, but a drink comes with the combo.
+
+────────────────────────────────────────────────────────────────────────────────
+[FP] Sample #4710  |  True: Human-Written  |  Pred: AI-Generated  |  Conf: 0.7808
+Words: 171  |  Chars: 959
+────────────────────────────────────────────────────────────────────────────────
+Censorship of films or TV shows, fitted for time and content on Television, is NOT right. Parents of children who may see this violent, sexually explicit, or profanity-heavy content are to blame for the child's viewing, and the company that airs the media is not responsible, nor is the creator of said showfilm. Basically, the only good censorship is self censorship. I am wondering if there is a good argument for WHY censorship is a good thing, or at least good for our current societal views. It just seems that the content deemed age-inappropriate shouldn't have to be taken out for the "good of the children." Much of European society seems to be okay with what would be called a bit "sexually explicit" in American media. Here in America, we're a lot more "okay" with violence than eastern countries seem to be. I think both are okay, and that as long as they are put on channels that are open to such material (AMC) why is there a problem beyond that?
+
+────────────────────────────────────────────────────────────────────────────────
+[FP] Sample #4122  |  True: Human-Written  |  Pred: AI-Generated  |  Conf: 0.8549
+Words: 109  |  Chars: 634
+────────────────────────────────────────────────────────────────────────────────
+Updated: the owners mailed us a check refunding us completely for the grooming. However, the letter they included with it was still rude! Even if they believed that shaving my dog was a miscommunication, they should accept responsibility and apologize. Instead, the owner said he did what he believed was best....without even calling first to check if it was ok. Absolutely the worst customer service I have ever received. I will never return here, and I will continue to tell my friends to take their dogs elsewhere. Final thought: It's not worth the gamble to take your pup here when there are plenty of better groomers in the area.
+
+────────────────────────────────────────────────────────────────────────────────
+[FP] Sample #5810  |  True: Human-Written  |  Pred: AI-Generated  |  Conf: 0.9953
+Words: 432  |  Chars: 2355
+────────────────────────────────────────────────────────────────────────────────
+The blue line is illustrating the net profit or loss the investor will realise according to how the price of the underlying asset settles at expiry. The x-axis represents the underlying asset price.  The y-axis represents the profit or loss. In the first case, the investor has a "naked put write" position, having sold a put option.  The strike price of the put is marked as "A" on the x-axis.  The maximum profit possible is equal to the total premium received when the option contract was sold.  This is represented by that portion of the blue line that is horizontal and extending from the point above that point marked "A" on the x-axis.  This corresponds to the case that the price of the underlying asset settles at or above the strike price on the day of expiry.  If the underlying asset settles at a price less than the strike price on the day of expiry, then the option with be "in the money".  Therefore the net settlement value will move from a profit to a loss, depending on how far in the money the option is upon expiry.  This is represented by the diagonal line moving from above the "A" point on the x-axis and moving from a profit to a loss on the y-axis.  The diagonal line crosses the x-axis at the point where the underlying asset price is equal to "A" minus the original premium rate at which the option was written - i.e., net profit = zero.  In the second case, the investor has sold a put option with a strike price of "B" and purchase a put option with a strike price "A", where A is less than B.  Here, the reasoning is similar to the first example, however since a put option has been purchase this will limit the potential losses should the underlying asset move down strongly in value. The horizontal line above the x-axis marks the maximum profit while the horizontal line below the x-axis marks the maximum loss. Note that the horizontal line above the x-axis is closer to the x-axis that is the horizontal line below the x-axis.  This is because the maximum profit is equal to the premium received for selling the put option minus the premium payed for buying the put option at a lower strike price.  Losses are limited since any loss in excess of the strike price "A" plus the premium payed for the put purchased at a strike price of "A" is covered by the profit made on the purchased put option at a strike price of "A".
+
+
+################################################################################
+#  FALSE NEGATIVES  (AI text misclassified as Human)
+#  (5 samples)
+################################################################################
+
+────────────────────────────────────────────────────────────────────────────────
+[FN] Sample #3718  |  True: AI-Generated  |  Pred: Human-Written  |  Conf: 0.5013
+Words: 29  |  Chars: 173
+────────────────────────────────────────────────────────────────────────────────
+ WHAT ARE YOU DOING?" screamed the Adversary. "Well, little Damnediel here gets cranky if he doesn't get his succubus milk. They're pretty much the only demon you have that 
+
+────────────────────────────────────────────────────────────────────────────────
+[FN] Sample #9390  |  True: AI-Generated  |  Pred: Human-Written  |  Conf: 0.5699
+Words: 996  |  Chars: 6269
+────────────────────────────────────────────────────────────────────────────────
+## How to Own a Rifle
+
+Owning a rifle can be a rewarding experience, whether for hunting, sport shooting, or personal protection. But before you dive into the world of rifle ownership, there are several important steps and considerations you must take into account. This guide will help you navigate the process from beginning to end and ensure you handle your firearm responsibly.
+
+### Spend Some Time Researching the Type of Rifle You Want to Own
+
+The first step to owning a rifle is determining which type of rifle best suits your intended use. Rifles come in various models designed for hunting, target shooting, or tactical purposes. Do you need a bolt-action rifle for precision shooting or a semi-automatic for quick follow-up shots? Evaluate what you plan to do with the rifle and select the model that aligns with those goals.
+
+### Look at Price Versus Quality
+
+Cost is a major factor when purchasing a rifle, and spending more doesn't always mean you're getting the best firearm. Research different brands and models, and read reviews from other rifle owners. Compare prices to quality and ensure you get the best value for your money. Remember, a higher price tag might reflect better build quality, durability, and customer support.
+
+### Research Your Local and National Laws Regarding Gun Ownership
+
+Laws surrounding gun ownership vary widely depending on where you live. In some countries, obtaining a rifle is relatively straightforward, while in others, it may involve extensive background checks, mandatory training, and waiting periods. Research your local and national regulations meticulously to ensure you comply with all legal requirements for owning a rifle.
+
+### Shop Around for the Best Deal
+
+Once you have a clear idea of the type of rifle you want and are aware of the legalities, it’s time to shop around. Visit multiple gun shops, explore online stores, and check out gun shows. Multiple options can provide different prices and sale packages that might include necessary accessories like scopes, slings, or cleaning kits.
+
+### Check Your Selection for Fit and Comfort
+
+A crucial aspect of choosing a rifle is ensuring it feels comfortable in your hands. Check whether the rifle’s length and weight suit your body’s dimensions and strength. Shouldering the rifle should feel natural, and you should be able to reach all its essential components effortlessly. Comfort will allow you to shoot more accurately and enjoyably.
+
+### Purchase a Rifle
+
+Once you’ve decided on the perfect rifle, it’s time to make the purchase. Depending on your locality, this could involve passing a background check and filling out legal documentation. Ensure you get a receipt and any applicable warranty information.
+
+### A Brand New Rifle Will Need Some Break-In Rounds
+
+A new rifle’s barrel typically requires a break-in period to achieve optimal accuracy. This involves firing a specified number of rounds, cleaning the barrel, and repeating. Consult the manufacturer’s guidelines for specific instructions on breaking in your new rifle.
+
+### Understand How to Handle a Firearm Safely
+
+Safety should be your top priority when owning a firearm. Familiarize yourself with the basic principles of gun safety: always treat the gun as if it’s loaded, never point the muzzle at something you do not intend to shoot, keep your finger off the trigger until you are ready to fire, and always be aware of your target and what lies beyond it.
+
+### Start with a Close-Range Target (25-yards)
+
+Begin your shooting practice by setting up a target at a close range, such as 25 yards. This will help you get accustomed to your rifle’s recoil, sight alignment, and overall functionality.
+
+### Before You Ever Fire a Shot (Make Sure Your Gun is Unloaded When You Do This), Aim at the Target
+
+Focus on aiming at your target without any ammunition loaded. Practice your stance, grip, and sight alignment. This helps develop muscle memory and allows you to become comfortable with handling the rifle.
+
+### Control Your Breathing
+
+Proper breath control is essential for accurate shooting. Practice taking deep, steady breaths and exhaling slowly. Squeeze the trigger at the natural respiratory pause for better control and precision.
+
+### Once You are Relaxed and Have Your Target in Your Sights, Begin Applying Pressure to the Trigger
+
+Start by applying gentle pressure on the trigger while maintaining a steady aim. The trigger pull should be smooth and controlled to avoid disrupting your aim.
+
+### Now, Load Your Gun
+
+After sufficient practice without ammunition, it’s time to load your rifle. Double-check that your target area is safe and clear before proceeding.
+
+### Once You Have Tried Shooting While Standing, Attempt it While Crouching, or Resting the Rifle on Something Solid and Stable
+
+Experiment with different shooting positions such as crouching or using a stable rest. Each position offers unique advantages and can help improve your accuracy and stability.
+
+### With a Little Practice, You Will Be Hitting Soda Cans at 25 Yards (22.9 m) With Little Effort
+
+Consistent practice will lead to significant improvements in your shooting skills. With dedication, you’ll find yourself hitting close-range targets with ease.
+
+### Cleaning the Rifle is a Necessity
+
+Regular cleaning and maintenance are crucial for the longevity and performance of your rifle. Always follow the manufacturer’s recommendations for cleaning procedures and products.
+
+### Storage of Your Rifle Should Comply With State and Local Laws
+
+Safe storage of your rifle is essential to prevent unauthorized access, especially from children. Ensure your storage method complies with all relevant laws and regulations.
+
+### Once You Have Mastered the Basics of Rifle Shooting, Try to Learn More Advanced Rifle Techniques Like Sniping
+
+After you’re comfortable with basic shooting, consider exploring advanced techniques and disciplines like sniping or long-range shooting. These skills require extensive training and practice but can be highly rewarding.
+
+Owning a rifle comes with significant responsibility. By following these steps and committing to continuous learning and safety practices, you can enjoy the benefits of rifle ownership while ensuring the safety of yourself and those around you.
+
+────────────────────────────────────────────────────────────────────────────────
+[FN] Sample #1306  |  True: AI-Generated  |  Pred: Human-Written  |  Conf: 0.6547
+Words: 21  |  Chars: 113
+────────────────────────────────────────────────────────────────────────────────
+puts leaves in bags attached to a leaf catcher. The bag has one of the most powerful screwdrivers I've ever seen.
+
+────────────────────────────────────────────────────────────────────────────────
+[FN] Sample #3879  |  True: AI-Generated  |  Pred: Human-Written  |  Conf: 0.7496
+Words: 14  |  Chars: 67
+────────────────────────────────────────────────────────────────────────────────
+performs a high jump and we see her score. gymnast is a top scorer.
+
+────────────────────────────────────────────────────────────────────────────────
+[FN] Sample #9623  |  True: AI-Generated  |  Pred: Human-Written  |  Conf: 0.8994
+Words: 183  |  Chars: 1101
+────────────────────────────────────────────────────────────────────────────────
+
+
+## Andrea Brancaccio
+
+Andrea Brancaccio is an Italian professional footballer who plays as a midfielder for Serie C Group C club Pescara.
+
+**Club career**
+
+Born in Naples, Italy, Brancaccio began his career in the youth system of hometown club Napoli. He made his professional debut for the club on 8 April 2018, coming on as a substitute in a 3-1 win against Bologna in Serie A.
+
+Brancaccio subsequently went on loan to Serie C club Potenza for the 2018–19 season, where he helped them achieve promotion to Serie B. After returning to Napoli, he was loaned to Serie B club Ascoli for the 2019–20 season.
+
+In July 2020, Brancaccio signed a permanent deal with Ascoli, remaining with the club for three years. During his time with Ascoli, he established himself as a key player and helped them achieve promotion to Serie A in the 2021–22 season. However, he was relegated with the club the very next season.
+
+In June 2023, Brancaccio joined Serie C club Pescara.
+
+**International career**
+
+Brancaccio has represented Italy at youth international level, playing for the Under-17 and Under-19 teams.
+
+
+
+
+
+################################################################################
+#  TRUE POSITIVES   (AI text correctly classified)
+#  (3 samples)
+################################################################################
+
+────────────────────────────────────────────────────────────────────────────────
+[TP] Sample #5415  |  True: AI-Generated  |  Pred: AI-Generated  |  Conf: 0.5000
+Words: 246  |  Chars: 1492
+────────────────────────────────────────────────────────────────────────────────
+Leasburg, North Carolina is a town in Montgomery County, North Carolina, United States. The population was 386 at the 2010 census. 
+
+**History**
+
+The community was founded as a railroad town in the late 19th century, named after a prominent member of the local railroad family. 
+
+**Geography**
+
+Leasburg is located at 35°07′36″N 79°17′30″W / 35.12667°N 79.29167°W / 35.12667;
+
+-79.29167 (35.12667, -79.29167).[1]
+
+It is situated in the Piedmont region of the state and lies along the Uwharrie National Forest. The Uwharrie River flows nearby. 
+
+According to the United States Census Bureau, the town has a total area of 1.0 square mile (2.6 km²), of which, 1.0 square mile (2.6 km²) of it is land and 0.04 square miles (0.1 km²) is water. 
+
+**Demographics**
+
+As of the census of 2000, there were 389 people, 150 households, and 108 families residing in the town. The population density was 389.0 people per square mile (149.8/km²). There were 167 housing units at an average density of 167.0 per square mile (64.5/km²). The racial makeup of the town was 77.07% White, 20.41% African American, 0.51% from other races, and 2.01% from two or more races. Hispanic or Latino of any race were 1.54% of the population.
+
+There were 150 households out of which 30.7% had children under the age of 18 living with them, 56.0% were married couples living together, 9.3% had a female householder with no husband present, and 30.7% were non-families. 27.3% of all households were made up of individuals and
+
+────────────────────────────────────────────────────────────────────────────────
+[TP] Sample #5151  |  True: AI-Generated  |  Pred: AI-Generated  |  Conf: 0.9245
+Words: 289  |  Chars: 1591
+────────────────────────────────────────────────────────────────────────────────
+In the universe where I live, becoming a clown is not just a profession but also a way of life. Every child learns to juggle and make balloon animals from a young age, and joining a circus is considered the ultimate goal. However, I always felt a little different from the other children. While I enjoyed performing, I also loved science and math. I knew that I wanted to study these subjects at a higher level, so when I was accepted to a prestigious "non-clown" college, I jumped at the opportunity. My parents were disappointed at first, as they had dreamed of me becoming a famous clown like them. But they eventually came around, and even became proud of me for pursuing a different path. But the rest of the clown community was not so accepting. When I returned home after graduation, I was met with sneers and disapproving looks. My former clown friends were distant, and some even refused to talk to me. I knew that going to a non-clown college was considered taboo in our society, but I never thought I would feel so alone. It seemed as though my education was a threat to their way of life. Still, I refused to let this discourage me. I started using my knowledge to improve the circus performances, experimenting with new tricks and designs for the caravans. Slowly but surely, the other clowns started to take notice. They saw that my education could benefit our community, and they began to respect me for it. I may not have followed the traditional path of a clown, but I had found a way to combine my passions and make a difference. And in the end, that was all that mattered.
+
+────────────────────────────────────────────────────────────────────────────────
+[TP] Sample #3082  |  True: AI-Generated  |  Pred: AI-Generated  |  Conf: 0.9994
+Words: 362  |  Chars: 2521
+────────────────────────────────────────────────────────────────────────────────
+Mandatory community service programs can offer students many unique opportunities for personal growth and development, both within the school setting and beyond. However, implementing such a program can also come with challenges, such as transportation for students, parental involvement, and the type of service required. It is important to consider all factors when exploring the potential benefits and challenges of introducing a mandatory community service program to students.
+Transportation can be a significant challenge when implementing a mandatory community service program. If students are expected to participate in activities away from school, they must be able to get there safely. Alternative methods of transportation, such as providing transportation services or partnering with local transportation providers, may need to be considered. Additionally, parental involvement in transportation is a crucial factor when planning a mandatory community service program.
+The type of service required is also an important factor in the planning of a mandatory community service program. It is essential that any community service activities be meaningful for students and the community; this can be achieved by closely assessing the needs of both. Additionally, consideration must be given to the capacity of students and the number of hours they are required to serve in the program.
+The long-term impact of community service programs, both on individuals and the community as a whole, is often overlooked. Participation in community service can not only teach students empathy and collaboration but can also teach them important life skills such as responsibility and respect. Additionally, students will gain valuable knowledge about their community and the impact they can have on it. Furthermore, the connections students make through volunteering often remain with them throughout their lives.
+Ultimately, the benefits of introducing a mandatory community service program to students can be significant. Students can gain important life skills, make meaningful connections with others, and develop a better understanding of their community. However, many challenges must be taken into consideration when planning such a program, including transportation, parental involvement, and the type of service required. With the sufficient planning and organization, it is possible to successfully implement a mandatory community service program for students that brings educational, social, and community benefits.
+
+
+################################################################################
+#  TRUE NEGATIVES   (Human text correctly classified)
+#  (3 samples)
+################################################################################
+
+────────────────────────────────────────────────────────────────────────────────
+[TN] Sample #465  |  True: Human-Written  |  Pred: Human-Written  |  Conf: 0.5003
+Words: 34  |  Chars: 160
+────────────────────────────────────────────────────────────────────────────────
+It 's not called " paying taxes . " It 's called " filing a tax return . " People are just sloppy when discussing some subject because you know what they mean .
+
+────────────────────────────────────────────────────────────────────────────────
+[TN] Sample #2198  |  True: Human-Written  |  Pred: Human-Written  |  Conf: 0.7489
+Words: 24  |  Chars: 124
+────────────────────────────────────────────────────────────────────────────────
+Mincemeat is a mixture of chopped dried fruit , distilled spirits and spices , and sometimes beef suet , beef , or venison .
+
+────────────────────────────────────────────────────────────────────────────────
+[TN] Sample #5404  |  True: Human-Written  |  Pred: Human-Written  |  Conf: 0.9756
+Words: 1512  |  Chars: 9273
+────────────────────────────────────────────────────────────────────────────────
+USS Hank (DD-702), an Allen M. Sumner-class destroyer, was named for Lieutenant Commander William Hank.
+
+Construction and commissiong
+Hank was launched on 21 May 1944 by the Federal Shipbuilding and Drydock Company at Kearny, New Jersey, sponsored by Mrs. William Edwin Hank, widow of Lieutenant Commander Hank, and was commissioned on 28 August 1944.
+
+Service history
+
+World War II
+After completing her Caribbean shakedown on 18 October, Hank joined , , and  at New York and then sailed for the Pacific reaching Pearl Harbor on 6 December via the Panama Canal and San Francisco. Hank reported to Ulithi on 28 December and sortied 2 days later as part of the screen for Task Force 38, a fast carrier force under Vice Admiral John S. McCain, Sr. The primary mission of the carriers was to conduct air strikes against strategic Japanese positions along the China coast and on Formosa and Luzon to distract enemy attention and to divert Japanese ships from the landings at Lingayen Gulf which were to begin on 9 January 1945. The day after the invasion was launched, Task Force 38 moved into the South China Sea to conduct a series of devastating raids on targets along the China Coast and in Indochina. After launching one final raid against Okinawa, the carriers and escorts, Hank included, returned to Ulithi on 26 January 1945.
+
+Joining Task Force 58, a reorganized fast carrier strike force under the command of Admiral Marc Mitscher, Hank sortied on 10 February. Carrier planes launched massive raids against airfields, aircraft factories, and shipping in the Tokyo area 16 and 17 February in paralyzing diversionary strikes prior to the invasion of Iwo Jima, on 19 February. These raids, launched less than  from Tokyo Bay itself, were the first carrier air strikes to hit Japan proper since the Doolittle raid of 1942.
+
+Among the ships which Hank helped screen in the 116 unit task force were battle veterans such as heavy cruiser , aircraft carriers , , , , , Yorktown, , and , and battleships , , , and . Deploying to the Iwo Jima area the afternoon of 18 February, Hank remained there to provide support for the invasion which began the following day, and she operated off the bitterly contested island until returning to Ulithi on 4 March.
+
+As the Pacific war moved into its climactic phases, Hank steamed from Ulithi on 14 March 1945, with Task Force 58 for further strikes against the Japanese home islands. Closing to within  of their targets, the carriers launched massive strikes against airfields on Kyushu and ships in the Inland Sea 18–19 March. Although under heavy air opposition from time to time, the carrier planes claimed a total of 528 Japanese aircraft destroyed. After participating in the bombardment of enemy shore positions—including radio facilities, a weather station, and an airfield on Minami Daito Shima on 27–28 March, Hank headed for Okinawa. Her task force furnished support for landings made on that heavily fortified island on 1 April, and Hank spent a busy week screening the carriers and stopping kamikazes with highly effective antiaircraft fire. The destroyer then reported to a lonely radar picket station, where on the afternoon of 11 April she narrowly averted disaster by her effective gunfire. As a kamikaze came in low off the port bow, heading directly for the bridge, Hanks accurate antiaircraft fire deflected it slightly, but the Zero came in close enough to kill three sailors before crashing into the sea and exploding close aboard.
+
+After repairs at Ulithi, Hank again joined Task Force 58 on 1 May to resume screening and radar picket duties off Okinawa. June was spent at San Pedro Bay, Philippines, undergoing replenishment and training, and on 1 July the carriers redesignated Task Force 38 and operating under Vice Admiral McCain in Admiral Halsey's 3rd Fleet sortied to launch further strikes against the home islands. Hank spent most of this period on hazardous and lonely radar picket duty, steaming  from the main body of ships to provide early warning of enemy air attacks.
+
+On the night of 18 July, Hank joined Destroyer Squadron 62 and Cruiser Division 18 for an antishipping sweep across the entrance to Tokyo Bay. At 22:30, she and the destroyer  mistakenly opened gunfire on the U.S. Navy submarine  at a range of  while Gabilan was on the surface in the Pacific Ocean off the Bōsō Peninsula, Honshu, Japan, at . Gabilan had difficulty diving in heavy seas and broached, and the destroyers' gunfire straddled her an estimated ten times  before she finally submerged and broke contact.
+
+As Hank patrolled her radar picket station on 9 August 1945, she and  found themselves in the midst of five kamikazes. One of the aircraft came so close to Hank that it drenched both ship and personnel forward with gasoline before the veteran ships destroyed it and the other four attackers. Borie had been hit in the after bridge structure and suffered 48 dead and 66 wounded, while Hank had to report one man missing in action and five wounded.
+
+Hostilities ceased on 15 August 1945, and Hank steamed proudly into Tokyo Bay 10 September to participate in the occupation. She continued operations around Japan and Pearl Harbor through 30 December, when she sailed for Charleston, S.C., via Eniwetok, Pearl Harbor, San Diego, and the Panama Canal.
+
+Korean War
+The veteran ship operated primarily out of New Orleans for reserve training cruises and good will visits to Caribbean and Central American ports until sailing on 6 September 1949 for the Mediterranean. During her 5 months with the 6th Fleet, Hank participated in amphibious operations and visited Gibraltar, Malta, France, Sicily, Italy, and Algeria. Returning to Norfolk on 26 January 1950, Hank engaged in training operations and a cruise to the Caribbean until sailing for the Far East and the Korean War on 6 September. She arrived Yokosuka, Japan, 1 month later and joined the United Nations Blockade and Escort Force off the Korean coast. Her movements centered mainly around Wonsan Harbor, then under siege, with frequent interruptions for blockade patrol and bombardment missions. Hank supported the evacuation of Wonsan in early December and then moved up to Hungnam to help provide the curtain of fire which covered the evacuation of Allied troops. In January and February 1951, Hank supported the 8th Army as it moved to recapture and consolidate Seoul and Inchon. Screening, blockade patrol, and shore bombardment constituted the destroyer's duties along the Korean coast until she sailed for the United States, reaching Norfolk on 9 June via San Diego, the Panama Canal, and Guantanamo.
+
+Post-war
+After a yard overhaul at Norfolk, Hank resumed the peacetime training operations, Caribbean exercises, and annual deployments to the Mediterranean that kept the fleet ready to serve America well at any moment on the seas. In the fall of 1956, in the Suez Crisis, as warfare flared over the nationalization of the Suez Canal, Hank was there.
+
+In 1960, the destroyer with the Navy began to reach into space. She participated in training for Project Mercury, America's first man-in-space effort, off the Virginia capes, and she was designated one of the recovery ships when Astronaut Lieutenant Commander Scott Carpenter made his orbital flight 24 May 1962. Hank operated with  on blockade and surveillance duty during the October 1962 Cuban Missile Crisis, remaining in the tension-filled Caribbean for nearly a month. She was designated a Naval Reserve Training Ship in October 1963 and proceeded to her new home port, Philadelphia. After undergoing repairs at Sun Shipbuilding & Drydock Co., Chester Pennsylvania, in 1964 Hank began reserve training cruises along the East Coast from Fort. Lauderdale, Florida, to Halifax, Nova Scotia, continuing into 1972.
+
+Argentine naval service
+
+Hank was decommissioned and sold to Argentina on 1 July 1972, and renamed ARA Seguí (D-25). She participated in the Falklands War, taking part in the initial invasion of the Falklands in April 1982.  Later, her Exocet missiles were removed, and remounted on an improvised coastal launch platform, from which they were used to hit HMS Glamorgan off Stanley at 06:37 on Saturday 12 June 1982. Segui was scrapped in 1983.
+
+Awards
+Hank received four battle stars for World War II, and four for Korean service.
+
+Reunions
+Men who served on the USS Hank hold a reunion in cities across the United States each year. Often spouses and families join them. Cities where reunions have been held include Buffalo, New York; Charleston, South Carolina; Minneapolis–St. Paul, Minnesota, and St. Louis, Missouri.
+
+References
+
+Citations
+
+Bibliography
+ Hinman, Charles R., and Douglas E. Campbell. The Submarine Has No Friends: Friendly Fire Incidents Involving U.S. Submarines During World War II. Syneca Research Group, Inc., 2019. .
+
+External links
+      history.navy.mil: USS Hank 
+   navsource.org: USS Hank
+        hazegray.org: USS Hank
+
+ 
+
+Allen M. Sumner-class destroyers of the United States Navy
+Ships built in Kearny, New Jersey
+1944 ships
+Maritime incidents in July 1945
+Friendly fire incidents of World War II
+World War II destroyers of the United States
+Cold War destroyers of the United States
+Korean War destroyers of the United States
+Seguí-class destroyers
+Segui
+

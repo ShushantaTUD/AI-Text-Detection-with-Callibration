@@ -1,0 +1,23 @@
+Classification Report: Combined_Ensemble_on_Ghostbuster_Random_Forest_D1
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human     0.3216    0.3390    0.3301      1000
+AI-Generated     0.9048    0.8979    0.9013      7000
+
+    accuracy                         0.8280      8000
+   macro avg     0.6132    0.6184    0.6157      8000
+weighted avg     0.8319    0.8280    0.8299      8000
+
+
+Confusion Matrix:
+--------------------------------------------------------------------------------
+
+[[ 339  661]
+ [ 715 6285]]
+
+                Predicted
+              Human  AI-Gen
+Actual Human     339    661
+       AI-Gen    715   6285

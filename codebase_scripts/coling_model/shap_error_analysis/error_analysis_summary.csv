@@ -1,0 +1,36 @@
+Test_Index,Category,True_Label,Predicted_Label,P(Human),P(AI),Confidence,Text_Preview,Text_Length_Chars,Text_Length_Words
+9623,FN,1,0,0.8994463,0.10055367,0.8994463,"
+
+## Andrea Brancaccio
+
+Andrea Brancaccio is an Italian professional footballer who plays as a midfielder for Serie C Group C club Pescara.
+
+**Club career**
+
+Born in Naples, Italy, Brancaccio began hi...",1101,183
+3879,FN,1,0,0.74962896,0.25037104,0.74962896,performs a high jump and we see her score. gymnast is a top scorer.,67,14
+1306,FN,1,0,0.65465707,0.34534293,0.65465707,puts leaves in bags attached to a leaf catcher. The bag has one of the most powerful screwdrivers I've ever seen.,113,21
+9390,FN,1,0,0.5698615,0.43013853,0.5698615,"## How to Own a Rifle
+
+Owning a rifle can be a rewarding experience, whether for hunting, sport shooting, or personal protection. But before you dive into the world of rifle ownership, there are sever...",6269,996
+3718,FN,1,0,0.50126183,0.49873814,0.50126183," WHAT ARE YOU DOING?"" screamed the Adversary. ""Well, little Damnediel here gets cranky if he doesn't get his succubus milk. They're pretty much the only demon you have that ",173,29
+5810,FP,0,1,0.0047032237,0.9952968,0.9952968,The blue line is illustrating the net profit or loss the investor will realise according to how the price of the underlying asset settles at expiry. The x-axis represents the underlying asset price.  ...,2355,432
+4122,FP,0,1,0.14508057,0.85491943,0.85491943,"Updated: the owners mailed us a check refunding us completely for the grooming. However, the letter they included with it was still rude! Even if they believed that shaving my dog was a miscommunicati...",634,109
+4710,FP,0,1,0.21924907,0.78075093,0.78075093,"Censorship of films or TV shows, fitted for time and content on Television, is NOT right. Parents of children who may see this violent, sexually explicit, or profanity-heavy content are to blame for t...",959,171
+8154,FP,0,1,0.2984305,0.7015695,0.7015695,"I think I've been here enough times that I should finally be giving it a rating. So far, I've pretty much only had fingers and fries combos. Three fingers is the right size if you're alone, unless you...",1161,220
+6476,FP,0,1,0.49899155,0.50100845,0.50100845,"Context: This paper presents a method which can be used to calculate models
+of the global solar corona from observational data. Aims: We present an
+optimization method for computing nonlinear magnetoh...",1629,239
+5404,TN,0,0,0.975629,0.02437103,0.975629,"USS Hank (DD-702), an Allen M. Sumner-class destroyer, was named for Lieutenant Commander William Hank.
+
+Construction and commissiong
+Hank was launched on 21 May 1944 by the Federal Shipbuilding and D...",9273,1512
+2198,TN,0,0,0.7489372,0.2510628,0.7489372,"Mincemeat is a mixture of chopped dried fruit , distilled spirits and spices , and sometimes beef suet , beef , or venison .",124,24
+465,TN,0,0,0.50034344,0.49965656,0.50034344,"It 's not called "" paying taxes . "" It 's called "" filing a tax return . "" People are just sloppy when discussing some subject because you know what they mean .",160,34
+3082,TP,1,1,0.00058734417,0.99941266,0.99941266,"Mandatory community service programs can offer students many unique opportunities for personal growth and development, both within the school setting and beyond. However, implementing such a program c...",2521,362
+5151,TP,1,1,0.07548642,0.9245136,0.9245136,"In the universe where I live, becoming a clown is not just a profession but also a way of life. Every child learns to juggle and make balloon animals from a young age, and joining a circus is consider...",1591,289
+5415,TP,1,1,0.49998528,0.5000147,0.5000147,"Leasburg, North Carolina is a town in Montgomery County, North Carolina, United States. The population was 386 at the 2010 census. 
+
+**History**
+
+The community was founded as a railroad town in the la...",1492,246

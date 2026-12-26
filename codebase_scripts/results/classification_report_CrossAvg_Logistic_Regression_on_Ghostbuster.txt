@@ -1,0 +1,23 @@
+Classification Report: CrossAvg_Logistic_Regression_on_Ghostbuster
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human     0.4327    0.6650    0.5242      1000
+AI-Generated     0.9482    0.8754    0.9103      7000
+
+    accuracy                         0.8491      8000
+   macro avg     0.6904    0.7702    0.7173      8000
+weighted avg     0.8837    0.8491    0.8621      8000
+
+
+Confusion Matrix:
+--------------------------------------------------------------------------------
+
+[[ 665  335]
+ [ 872 6128]]
+
+                Predicted
+              Human  AI-Gen
+Actual Human     665    335
+       AI-Gen    872   6128

@@ -1,0 +1,16 @@
+Classification Report for Stacking_Dataset2_on_Independent
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human       0.30      0.22      0.25      1000
+AI-Generated       0.89      0.93      0.91      7000
+
+    accuracy                           0.84      8000
+   macro avg       0.60      0.57      0.58      8000
+weighted avg       0.82      0.84      0.83      8000
+
+
+Confusion Matrix:
+[[ 217  783]
+ [ 507 6493]]

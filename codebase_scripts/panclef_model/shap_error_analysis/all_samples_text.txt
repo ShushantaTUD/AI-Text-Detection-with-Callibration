@@ -1,0 +1,404 @@
+
+################################################################################
+#  FALSE POSITIVES  (Human text misclassified as AI)
+#  (5 samples)
+################################################################################
+
+────────────────────────────────────────────────────────────────────────────────
+[FP] Sample #2469  |  True: Human-Written  |  Pred: AI-Generated  |  Conf: 0.5080
+Words: 399  |  Chars: 2341
+────────────────────────────────────────────────────────────────────────────────
+ZZ Top Bassist Dusty Hill Dies At 72 – Houston Public Media
+
+The legendary bearded bassist played on 15 albums over the Rock and Roll Hall of Fame band’s nearly 50-year history.
+
+Dusty Hill, bearded bassist for legendary Houston rock band ZZ Top, has died. He was 72.
+
+The news was confirmed on Facebook Wednesday by his bandmates Billy Gibbons and Frank Beard, who said he passed away in his sleep in his Houston home.
+
+“We, along with legions of ZZ Top fans around the world, will miss your steadfast presence, your good nature and enduring commitment to providing that monumental bottom to the ‘Top,'” the two wrote on Facebook.
+
+His cause of death was not immediately known on Wednesday.
+
+The band had recently posted on its official website that Hill was home in Houston recovering from a hip injury, forcing them to cancel a number of concerts on their “Celebration With ZZ Top” tour. He was replaced by the band’s guitar tech, Elwood Francis.
+
+Born Joe Michael Hill in Dallas, Dusty Hill headed to Houston in 1970 and joined ZZ Top, alongside guitarist Billy Gibbons and drummer Frank Beard. The band grew in popularity blending blues and rock and roll, and went on to release 15 albums in their roughly 50-year history.
+
+Their 1984 album “Eliminator,” which featured the hits “Gimme All Your Lovin'”, “Sharp Dressed Man”, and “Legs,” sold more than 10 million copies and was certified Diamond by the Recording Industry Association of America. The band also had four Platinum records — with the 1985 album “Afterburner” going five-times Platinum — and four Gold records with Hill on bass and backing vocals.
+
+Hill and his bandmates were inducted into the Rock and Roll Hall of Fame in 2003 by Rolling Stones guitarist Keith Richards.
+
+While ZZ Top is among the most successful rock bands in history, they’re perhaps best known for the signature black sunglasses and long beards worn by Hill and Gibbons, which were introduced in the 1970s. According to the liner notes of their 2004 album "Rancho Texicano: The Very Best of ZZ Top,” detailed by Yahoo! Entertainment in 2012, the two returned from a vacation and realized they’d both grown out their facial hair. Rather than shave, the pair decided to keep it.
+
+In 1984, razor company Gillette reportedly offered the duo $1 million to shave off their famous facial hair. They declined.
+
+────────────────────────────────────────────────────────────────────────────────
+[FP] Sample #3506  |  True: Human-Written  |  Pred: AI-Generated  |  Conf: 0.6483
+Words: 288  |  Chars: 1561
+────────────────────────────────────────────────────────────────────────────────
+Point of all of this ? There’s two. First, my problem isn’t that I don’t understand that I did wrong and all that goes along with that. Frankly, what I don’t understand is why they didn’t have more of a sense of humor about it all. Sheesh, I’ve been ripped off dozens of times in my life, some for as much as $20,000. I didn’t go out and pursue felony charges against anyone. I chalked it up as experience and moved on. Second, why were they so attached to their anger? I had dozens of people who I had already refunded before I was charged. They’d get really upset when they got their money back! It’s like I pulled the rug out from under their anger and was making it difficult for them to throw a fit anymore.
+
+What I’ve gathered from all of this? Crime isn’t for me. People love their anger more than they love their money. People love their money more than they love anyone or anything else other than their anger. People want their enemies to suffer horrible punishments, far beyond what our justice system measures out. People don’t want to have to lift a finger, or come out of their comfort zone, to bring about those punishments in reality. It’s all very contradictory. There seems to be a disconnect between the hate in their souls and the will in their minds. Come on guys, if you’ve got hate in your heart...let it out….or shut the fuck up and go on with your lives. It’s like the worst of everything. They’ve got this seething hatred that still isn’t enough to overcome their sloth or cowardice. Isn’t that the very definition of a spineless worm?
+
+────────────────────────────────────────────────────────────────────────────────
+[FP] Sample #2947  |  True: Human-Written  |  Pred: AI-Generated  |  Conf: 0.7708
+Words: 637  |  Chars: 3959
+────────────────────────────────────────────────────────────────────────────────
+Twitter CEO Jack Dorsey explains his vision for social media's future
+
+Twitter CEO Jack Dorsey said Wednesday he envisions his short-message service becoming less centralized over time, a development that will give social media users more control over their data and the type of content they see.
+
+The remarks build on earlier comments Dorsey has made about the future of social media. In 2019, Twitter said it was working on Bluesky, a project focused on creating "an open and decentralized standard for social media" that could help the site better combat online abuse and misinformation. The social network also began testing a forum called Birdwatch that lets users spot misleading tweets and weigh in on why they think the information is wrong.
+
+"We want to stay ahead of where the market is moving and where people are moving," Dorsey said at Goldman Sachs' virtual Technology and Internet Conference on Wednesday. "I believe so much that this trend will come to pass."
+
+In the 40-minute interview, Dorsey spoke about a variety of topics, including regulation and Twitter's plans to explore revenue outside of advertising.
+
+Here are some highlights:
+
+Moving beyond the tweet: Twitter needs to move beyond 280-character tweets in order to add to the "public conversational layer of the internet," Dorsey said. The company has been testing "fleets," a tool that lets you share content that disappears in 24 hours. It's also been experimenting with an audio chatroom feature called Spaces, and acquired the newsletter platform Revue. Twitter is trying to make it easier to follow topics and interests.
+
+Twitter can also become a place for recruiting, Dorsey said, noting that people are using the site to find others they want to work with or to share interests. "We don't want to be seen as just the thing that shows you what's happening right now," he said.
+
+Regulation: US lawmakers have been eyeing changes to a federal law called Section 230 that shields internet companies from liability for content posted by users. Dorsey referred to the growing debate, saying more transparency around content moderation was needed. But he also noted that changing Section 230 could impact online reviews, message boards and other content on the internet. Twitter is in "active discussions with regulators," he said, but cautioned that some proposals could reduce competition or "the spirit of an open Internet."
+
+Content moderation: Twitter's efforts to label misinformation and its permanent ban of former President Donald Trump have rubbed some conservative users the wrong way, prompting them to bolt from the platform to explore alternatives, such as Parler and Gab. Dorsey, though, doesn't seem too worried about a drop in daily users. He said that 80% of Twitter's users are outside the US and that the service has more than 50 accounts with more than 25 million followers.
+
+Decentralizing social media: Dorsey talked about the various ways Twitter is looking at giving users more control over their experience on the site. Twitter users, for example, might be able to choose different algorithms, which social networks use to choose the content users see, to curate their experiences. Third-party developers could also build their own algorithms for people to choose. "You just level the playing field even more and we're competing on the true merit of where the world is moving rather than just, you know, hosting and owning the content," he said.
+
+Subscription: Twitter has been looking at new ways to generate revenue outside of advertising. That includes ideas like charging a subscription fee for services such as TweetDeck, a dashboard for scheduling tweets and managing multiple accounts. Twitter is also looking at charging for exclusive content or ad-free feeds, Bloomberg reported Monday. Dorsey said the company wants to focus on the "economic incentive to the people who are contributing to Twitter." The social network is studying those ideas.
+
+────────────────────────────────────────────────────────────────────────────────
+[FP] Sample #2085  |  True: Human-Written  |  Pred: AI-Generated  |  Conf: 0.9047
+Words: 776  |  Chars: 4633
+────────────────────────────────────────────────────────────────────────────────
+Having received a classical education in England, he returned home and entered the University of Virginia, where, after an extravagant course, followed by reformation at the last extremity, he was graduated with the highest honors of his class. Then came a boyish attempt to join the fortunes of the insurgent Greeks, which ended at St. Petersburg, where he got into difficulties through want of a passport, from which he was rescued by the American consul and sent home. He now entered the military academy at West Point, from which he obtained a dismissal on hearing of the birth of a son to his adopted father, by a second marriage, an event which cut off his expectations as an heir. The death of Mr. Allan, in whose will his name was not mentioned, soon after relieved him of all doubt in this regard, and he committed himself at once to authorship for a support. Previously to this, however, he had published (in 1827) a small volume of poems, which soon ran through three editions, and excited high expectations of its author’s future distinction in the minds of many competent judges.
+
+That no certain augury can be drawn from a poet’s earliest lispings there are instances enough to prove. Shakespeare’s first poems, though brimful of vigor and youth and picturesqueness, give but a very faint promise of the directness, condensation and overflowing moral of his maturer works. Perhaps, however, Shakespeare is hardly a case in point, his “Venus and Adonis” having been published, we believe, in his twenty-sixth year. Milton’s Latin verses show tenderness, a fine eye for nature, and a delicate appreciation of classic models, but give no hint of the author of a new style in poetry. Pope’s youthful pieces have all the sing-song, wholly unrelieved by the glittering malignity and eloquent irreligion of his later productions. Collins’ callow namby-pamby died and gave no sign of the vigorous and original genius which he afterward displayed. We have never thought that the world lost more in the “marvellous boy,” Chatterton, than a very ingenious imitator of obscure and antiquated dulness. Where he becomes original (as it is called), the interest of ingenuity ceases and he becomes stupid. Kirke White’s promises were indorsed by the respectable name of Mr. Southey, but surely with no authority from Apollo. They have the merit of a traditional piety, which to our mind, if uttered at all, had been less objectionable in the retired closet of a diary, and in the sober raiment of prose. They do not clutch hold of the memory with the drowning pertinacity of Watts; neither have they the interest of his occasional simple, lucky beauty. Burns having fortunately been rescued by his humble station from the contaminating society of the “Best models,” wrote well and naturally from the first. Had he been unfortunate enough to have had an educated taste, we should have had a series of poems from which, as from his letters, we could sift here and there a kernel from the mass of chaff. Coleridge’s youthful efforts give no promise whatever of that poetical genius which produced at once the wildest, tenderest, most original and most purely imaginative poems of modern times. Byron’s “Hours of Idleness” would never find a reader except from an intrepid and indefatigable curiosity. In Wordsworth’s first preludings there is but a dim foreboding of the creator of an era. From Southey’s early poems, a safer augury might have been drawn. They show the patient investigator, the close student of history, and the unwearied explorer of the beauties of predecessors, but they give no assurances of a man who should add aught to stock of household words, or to the rarer and more sacred delights of the fireside or the arbor. The earliest specimens of Shelley’s poetic mind already, also, give tokens of that ethereal sublimation in which the spirit seems to soar above the regions of words, but leaves its body, the verse, to be entombed, without hope of resurrection, in a mass of them. Cowley is generally instanced as a wonder of precocity. But his early insipidities show only a capacity for rhyming and for the metrical arrangement of certain conventional combinations of words, a capacity wholly dependent on a delicate physical organization, and an unhappy memory. An early poem is only remarkable when it displays an effort of reason, and the rudest verses in which we can trace some conception of the ends of poetry, are worth all the miracles of smooth juvenile versification. A school-boy, one would say, might acquire the regular see-saw of Pope merely by an association with the motion of the play-ground tilt.
+
+────────────────────────────────────────────────────────────────────────────────
+[FP] Sample #3492  |  True: Human-Written  |  Pred: AI-Generated  |  Conf: 0.9979
+Words: 276  |  Chars: 1495
+────────────────────────────────────────────────────────────────────────────────
+Just as the veteran cannot control his flashbacks nor can an individual who lives fighting depression control the days they feel down. The good news is we can try!
+
+Unlike a bad case of the chicken pox, depression is not visible. I have been told my depression is all in my head. Obviously, if you can’t see it, it cannot exist, right? Wrong! We are near or next to people each day and have no idea they fight to embrace the positive side of existence.
+
+There are days when I feel like that cartoon character that walks around with a pesky rain cloud overhead. Other days, I awake to find sunshine in my head, heart and soul.
+
+Each day, I struggle to achieve inner peace and true happiness. My tool box filled with tips and tricks of being positive shows wear and tear from years of usage. It isn’t sitting in the corner collecting dust. Each morning, I write in my journal.
+
+Writing in my journal helps steer me towards the positive, set goals and recognize achievements from the previous day. In bed, at night, I visualize positive ending scenarios. Each day, I push forward through the storm, towards the bright light of smiles and feel good moments.
+
+Some days I dance, some days I falter.
+
+Some days I am a circus clown doing a juggling act. Often, I grow weary and tired. Yet, I continue my goal to push through the wall that often seems to block my path to a life of content. Determination and the knowledge that I am a winner keeps me going.
+
+What is one thing that made you smile today?
+
+
+################################################################################
+#  FALSE NEGATIVES  (AI text misclassified as Human)
+#  (5 samples)
+################################################################################
+
+────────────────────────────────────────────────────────────────────────────────
+[FN] Sample #2015  |  True: AI-Generated  |  Pred: Human-Written  |  Conf: 0.5011
+Words: 622  |  Chars: 3510
+────────────────────────────────────────────────────────────────────────────────
+It wuz a mornin' with a grey sky hangin' low, as if makin' peace with the earth after a long night's ponderin'. The folks in the village of Honeysuckle had gathered 'round, their faces a mix'n'match of sorrow and curiosity, all standin' outside the very house where S. Annie had once hoped to find a peace she hadn't yet discovered.
+
+As they watched, the door opened with a creak that seemed to echo the uncertainty in S. Annie's heart. She stepped out, her figure draped in a somber black, as if tryin' to wrap herself in the mantle of grief alone. Her eyes held a look that revealed a storm of sorrow and resolve, as she took a deep breath, bravely facin' the world that had turned upside down.
+
+"Mornin', S. Annie," greeted old Mr. Jenkins, his voice a gentle command amongst the murmuring crowd. "Your husband's funeral is tomorrow, ain't it?"
+
+S. Annie nodded, her voice steady despite the ache in her heart. "Yes, Mr. Jenkins, we're arrangin' everything as we should, accordin' to his wishes. But I've been thinkin'—" She paused, her gaze drifting over the assembled townsfolk — "Would it be too much to ask for a bit more privacy during this time? This house has a formality that doesn't sit well with my heart."
+
+A silence fell, and then Mrs. Thompson stepped forward, her hands fidgeting with the hem of her dress. "We could all gather at the old barn, up the hill. It ain't polished like this here house, but it's open, and it's where we'd meet for squares and laughter. It feels right, somehow."
+
+S. Annie's spirit lifted, a flicker of gratitude shinin' in her eyes. "I appreciate your kindness, Mrs. Thompson. Yes, the barn shall be our gathering place. Let our private sorrow mingle with the whispers of old memories and the promise of new beginnings."
+
+The village folk, moved by S. Annie's grace, set about preparin' the barn. Long planks of wood and fresh straw were arranged, and quilts hung over the windows, casting a warm, homely glow upon the space. As dusk settled, S. Annie found herself amongst friends, their voices a soft hum as they shared stories and laughter. The barn, once a place of work, now became a sanctuary, its simple charm beliein' the serenity and strength within its walls.
+
+Meanwhile, in a quiet corner, S. Annie's friend Eliza had been silently workin' on a project. "S. Annie," she called, holdin' up a small wooden box, "I made somethin' for you. A keepsake to remember Joe by."
+
+S. Annie's hand trembled as she took the box. Inside lay a tiny sculpture of a pair of hands clasped together, a symbol of their love and the bond that would never fade. "Thank you, Eliza. This will warm my heart on the coldest of nights."
+
+As days passed, S. Annie found a balance between mournin' and movin' forward. The villagers' support, the simplicity of the barn gatherings, and the simple gifts from friends all helped her to heal. "You're stronger than you realize," a stranger had once whispered, and in the quiet of the barn, S. Annie believed it.
+
+And so, life in Honeysuckle went on, with its share of joys and sorrows, but always with the warmth of community, the strength of a woman who learned to embrace life's unpredictability, and the gentle reminder that true respect lies not in the grandeur of displays, but in the memories we hold dearest.
+
+It wuz a simple lesson she learned: the heart of a home is not in its porticos and ornaments but in the love that fills its corners, the laughter that echoes through its walls, and the memories that become its foundation.
+
+────────────────────────────────────────────────────────────────────────────────
+[FN] Sample #2754  |  True: AI-Generated  |  Pred: Human-Written  |  Conf: 0.5887
+Words: 721  |  Chars: 4561
+────────────────────────────────────────────────────────────────────────────────
+Epic Showdown: Brady and Stafford Set the Stage for an Electrifying NFC Clash
+
+When Tom Brady and Matthew Stafford face off at SoFi Stadium as the Los Angeles Rams take on the Tampa Bay Buccaneers, it won't just be another game; it'll be a clash of two NFL titans whose paths, though distinct, have both led to remarkable team transformations. The encounter is highly anticipated, marking only their third direct confrontation in their storied careers. Each quarterback has previously secured one win apiece against the other, setting the stage for an intense contest.
+
+Brady, who defied age expectations by joining the Buccaneers and leading them to a Super Bowl title, has been a beacon of consistency and leadership. "Every time you step onto the field, you have to prove yourself all over again," Brady stated emphatically. "That's the kind of pressure and motivation that pushes me every week."
+
+On the other side, Matthew Stafford's move to the Rams has breathed new life into the franchise, showcasing a more dynamic and aggressive offense. Despite the fresh start and strong performances, Stafford has historically found himself overshadowed in games involving Brady's teams. Stafford's injuries cost him participation in previous matches in 2010 and 2014, where Brady's performances were nothing short of stellar.
+
+Reflecting on those missed chances, Stafford admitted, "Missing games is always tough, especially against a competitor like Tom. But every game is a new opportunity to write a different story."
+
+Indeed, history has not been kind to Stafford in previous encounters with Brady-led squads. Brady's teams have not only won all of their direct matchups, but they've also gone on to win the Super Bowl every season they faced off against Stafford. Determined not to let history repeat itself, Stafford insists, "We're in a different place now. We have the tools to compete at the highest level, and it starts with believing we can beat anyone."
+
+Brady's former teammate, safety James Ihedigbo, emphasized, "Brady's presence on the field is unmatched. You always feel like you're up against the best, and that's what makes games against him so compelling."
+
+LeGarrette Blount, who played alongside Brady, echoed similar sentiments. "Tom has a way of inspiring greatness in everyone around him," Blount said. "It's infectious, and that's why he's been so successful everywhere he goes."
+
+Despite Stafford's historical challenges against Brady's teams, he approaches the forthcoming game with respect and strategic focus. "I've learned a lot watching Tom over the years. His success doesn't just come from skill; it comes from discipline and dedication to the game," Stafford said, acknowledging the remarkable career of his rival while setting his sights on a victory.
+
+The two last met in a direct matchup year ago, with Stafford's Rams triumphing despite the Buccaneers' strong postseason run, culminating in another Super Bowl win. That game underscored not only Stafford's capabilities but also the looming challenge he represents for Brady's Buccaneers in trying to maintain their championship standard.
+
+For Stafford, this game amounts to more than a regular season fixture; it's a quest to curb not just Brady's on-field success but a potential repeat of another Super Bowl victory. "Winning isn't just about taking one game at a time; it's about seizing opportunities against the best to make a statement," Stafford expressed.
+
+This clash at SoFi Stadium not only offers a chance for Stafford to finally tip the scales but also hints at prospective playoff implications, positioning themselves strongly within the NFC. Given their historic meetings, this game is likely to set the tone for the rest of the season.
+
+In an arena filled with history, narratives, and the inherent drama of professional football, the Brady vs. Stafford duel is laced with intrigue. Whether Stafford can rewrite his story against the Brady-dominated past remains one of the most anticipated questions of this NFL season.
+
+Brady encapsulated the critical focus these games demand: "Games like this are why you play. It's about competing at the highest level against great competitors like Matthew."
+
+In a league where dynasties are scarce and individual brilliance must merge with team success, the matchup between these elite quarterbacks isn't just defined by their own accolades but by the legacy they continue to carve out with their respective teams. The football world watches eagerly to see who will emerge victorious in this battle of NFL heavyweights.
+
+────────────────────────────────────────────────────────────────────────────────
+[FN] Sample #1083  |  True: AI-Generated  |  Pred: Human-Written  |  Conf: 0.6841
+Words: 772  |  Chars: 4553
+────────────────────────────────────────────────────────────────────────────────
+There will be many rumors in our village, some born of malice, others of simple misunderstanding. They will flourish and wither, leave their mark, and be forgotten, like the wildflowers that briefly paint the meadows in springtime. The threads of these whispers, these half-truths and exaggerations, will weave themselves into the larger tapestry of our lives, binding some together and tearing others apart. For the life of a village is not a smooth, unbroken cloth, but a patchwork of bright and faded squares, each telling a story of joy or sorrow, triumph or despair. To-day the subject of discussion may be the health of old Mrs. Abernathy; to-morrow, it may be the scandalous behavior of young Miss Fairchild. The quiet family dramas that take place behind closed doors provide plenty of material for the endless conversations that echo through our streets. Even in a limited life of a village this is true. It was more true of the time of my story, which lacking plot must rely for interest on the influential rela-
+
+It was not long after Grey Pine had finally shaken off the last vestiges of its former derisive moniker that a new source of gossip arose, this one centered on the burgeoning relationship between Miss Eleanor Ainsworth, the vicar’s daughter, and Mr. Thomas Harding, the newly arrived schoolmaster. Miss Ainsworth, a woman of considerable charm and beauty, had long been regarded as one of the village's most eligible young ladies. Mr. Harding, on the other hand, was a man of humble origins, with a reputation for intellectual brilliance but little in the way of worldly possessions. Their courtship was a slow and deliberate dance, conducted under the watchful eyes of the village busybodies. Some declared it a match made in heaven, praising the union of beauty and brains. Others, more cynical, predicted disaster, convinced that a lady of Miss Ainsworth's standing could never be truly happy with a man of Mr. Harding's social status.
+
+And the Penhallows? Ah, the Penhallows were ever present, ever observing, their influence felt in every corner of our small world. While the younger members of the family had scattered to seek their fortunes elsewhere, the elder Pennhallows remained rooted in the land, their roots entwined with the very soil of our village. Mr. Samuel Penhallow, the patriarch of the family, watched the unfolding drama with a mixture of amusement and concern. He had seen many such romances blossom and wither over the years, and he knew that the path to true love was rarely smooth. He often remarked that the union between two individuals was never the concern of anyone but the involved, but, of course, he was ever the exception to the rule.
+
+The story of James Penhallow, who had made his fortune in trade and established the family's presence near the Pennsylvania Alleghanies, was often invoked as a reminder of the family's adventurous spirit. Some even whispered that Mr. Harding reminded them of a younger James Penhallow, a man of ambition and drive, determined to make his mark on the world. Perhaps that was why Mr. Penhallow took such an interest in the budding romance, seeing in Mr. Harding a reflection of his own youthful vigor. Regardless, their connection was one to witness from afar, as meddling was an invitation to trouble of any measure.
+
+As the seasons changed, so too did the rumors surrounding Miss Ainsworth and Mr. Harding. One week they were engaged, the next they were estranged. One day Miss Ainsworth was seen weeping in the churchyard, the next she was laughing merrily in Mr. Harding's company. The village was in a constant state of suspense, eagerly awaiting the next twist in the tale. Meanwhile, the village continued on, a mix of the old and new in every passing day. The story of Grey Pine, once a folly, now an integral part of the Penhallow legacy, served as a reminder that even the most ridiculed can find their place in the world.
+
+Through it all, the lives of the villagers continued, each individual striving to make their own way in the world. Some sought wealth, others sought love, and still others sought simply to find a moment of peace in a world that was often chaotic and unforgiving. The story of our village is not just the story of its prominent families or its scandalous romances, but the story of all those who call it home, from the humblest farmer to the wealthiest landowner. And in the end, it is the connections between these individuals, the shared experiences and mutual dependencies, that define the true character of our community.
+
+────────────────────────────────────────────────────────────────────────────────
+[FN] Sample #1773  |  True: AI-Generated  |  Pred: Human-Written  |  Conf: 0.8635
+Words: 786  |  Chars: 4150
+────────────────────────────────────────────────────────────────────────────────
+What an amusing preference my cousin has for ingenious contractions, one would suppose he had a dislike of tedious speech from the way in which he economizes it. And what a curious phrase that is! 'A capital freak of weather!' Let me see, I may safely infer that the letters 'twp' signify 'twilight', and as this is twilight, and as I glance out the window, and as the trees are swaying in the breeze, and as the very stars are beginning to twinkle, and as I am still lingering in bed, it seems altogether doubtful that I shall take a turn in the garden this eve
+
+But I must away, for 'tis high time for a stroll, and a note from my dear Bob has awakened in me a desire for a bit of exercise. Bob, that most irrepressible of young men, who has a trick of knocking the pegs out from under the stiffest of formalities. And now, a most satisfactory greeting from the young master of the house greets mine eyes - two letters, neatly done up in a single envelop, with a flourish of the postal stamp. Forgive me, Bob, but I must confess that your epistolary style is a marvel - 'Tthe Lwith kindest regards and a most sincere Expr:s of fraternity' indeed! Though I should have thought it rather more consonant with the dignity of your station to use the full form.
+
+The contents of the envelop, I must confess, rather tickled my fancy. A formal offer from the President of a certain university in New England, inviting our distinguished relative, Mr. Pagebrook, to take up the chair of Professor of Literature - the very thing my cousin has been angling for these many years. A job that will put a mighty penny in his pocket, I should think. I certainly do hope he accepts - his prosperity is one of the few things I hold dear. The salary, if I am not mistaken, is quite satisfactory - 'five hundred dollars yearly, together with a comfortable house to live in'.
+
+Upon reading the letter, Mr. Pagebrook's countenance undergoes a marked change - a resurrection, if you like. His manner, which had been somewhat glum, now relaxes considerably, and he begins to chuckle and pipe up as he writes a letter of acceptance. I observe, however, that he does not merely dash off a hasty reply, but takes his time to polish up the sentences, and to sprinkle a few felicitous phrases about. His letter, I should think, will be a masterpiece of politesse - he will certainly owe no thanks to me for suggesting it.
+
+A stroll, as I mentioned earlier, has become an imperative necessity. I shall put on my boots - or rather, I shall have them polished - and set out to get a breath of fresh air. Or rather, to take a turn about the garden - though I fear I may be out of time. The trees, as I said, are swaying gently in the breeze - all is so peaceful - a sweet thing, indeed, to get out of that stifling room.
+
+As I proceed to the glass, I take notice of a piece of poetry on the mantle - a sweet little thing, penned by Matthew Arnold, no doubt. His words are full of flair, don't you think? Though I must confess that 'hoe should thy verdant curls be set / Washing about thy shoulders softly free' has a certain somewhat antiquated charm to it. And the idea of a scholar being a component of a'round rosy Aposey' does verge on the fantastical - like one of those bewitching mythological creatures out of the Old Testament.
+
+As I return to my bedchamber, and settle myself in one of the comfortable armchairs, I take up my pen and think of the letter that I shall write to my cousin. A letter of felicitations, of course, but also of the most particular style, beseeching him, if I may so put it, to have a spot of breakfast brought to me. By now, I am famished, and my eggs and bacon are no doubt burning to a crisp in the kitchen. Shall I send Moses after them, I wonder? Or shall I rise and fetch them myself?
+
+But I must first attend to a matter of some importance - the matter of style. I must write to my cousin in a manner befitting his station - casping, if only a little, with the sobriety of a more formal life. And so, I think I shall address him as 'Billy', if you please - a teensy diminutive, but one that conveys, I daresay, a certain... lacking of rigor.
+
+────────────────────────────────────────────────────────────────────────────────
+[FN] Sample #1994  |  True: AI-Generated  |  Pred: Human-Written  |  Conf: 0.9869
+Words: 803  |  Chars: 4203
+────────────────────────────────────────────────────────────────────────────────
+Fritz was put out. He had not at all intended to be ferocious to Lotta, and to be made ferocious in the very beginning of the ball was more than he could bear with equanimity. Of all things, this was the very thing which he had most taught himself to dread. He had seen something of the world, though his world had been comprised within narrow limits, and had taught himself to believe that from such a girl as Lotta Schmidt no treatment but tyranny was to be expected. A man must assert himself at once, or she would walk over him as she did over those unfortunate women, her aunts.
+
+Now, he had asserted himself, as he told himself, from the very first. When he found her standing up to dance with Herr Planken, he had at once cut out that old sinner, and had carried off Lotta as his own lawful prize. At that moment he had felt himself to be master of the situation. But how was it with him now? He had asked her to dance again, simply meaning to be kind, and she had snubbed him before the whole room. And how well he had seen that she enjoyed the triumph! He liked her courage, her beauty, her power; but he would let her know that she was not, therefore, to be empress of him.
+
+So he danced with Adela Bruhl, and talked with a gayety that was quite foreign to his habits. Adela Bruhl had fifteen hundred florins! What was fifteen hundred florins to him? She was but a little chit of a thing, who was not for a moment to be compared to Lotta. He waltzed, however, with the one; and when, as he stood fanning himself after his exertions, he saw the other standing opposite to him, he could not resist the temptation of asking her to sup with him.
+
+“Supper!” said Lotta, affecting surprise. “What, already? Is it not too early, Herr Richter?”
+
+Now, Fritz, though he was aware that it wanted an hour to the recognized time, though he would have preferred to postpone the important act for another half-hour at the least, was not the man to be laughed out of his proposition by his own lady-love, in the face of a whole ball-room. It was the very thing to make him carry it out instantly, though it would be sure to be uncomfortable to Lotta, and though he himself would be only too conscious how much more pleasantly the time might be spent.
+
+“Not at all too early for me,” said he. “I suppose I may have supper when I please.”
+
+“Oh, certainly,” said Lotta.
+
+“Will you do me the honour?”
+
+“The honour!” said Lotta.
+
+“If you will condescend so far,” said Fritz, making a bold attempt to regain his good humour.
+
+“I am very hungry, I own,” said Lotta; “and it is better to eat while one has an appetite. Will you take my hand to the supper-room, Herr Richter?”
+
+There was nothing more to be said, and Fritz led her away to the supper-room. It may be doubted whether either of them much enjoyed that slow progression. But this, at any rate, was the fact, that everybody saw that they went together; and everybody knew that Lotta Schmidt had refused to dance with the man who was now taking her down to supper. This is one of those triumphant moments in the career of a young lady which go far to make up for any previous little reverses. There is, of course, something of the bitterness of purchased triumph in it. Such a moment is no doubt somewhat dangerous, as it must be built more or less on deceit. But how many moments come in the lives of young ladies when some amount of such danger must be incurred; and then, how sweet is the triumph!
+
+When at last they were alone, or as nearly alone as they could be in a supper-room, which, to give the manager of the Red Lion his due, was by no means badly crowded, Fritz thought that it became him to begin and make himself agreeable.
+
+“Don't let us stay here all night,” he said, “it’s so terribly hot.”
+
+“Go as soon as you like, then,” said Lotta. “But I am hungry; and as it was your own proposition, you have no right to hurry me.”
+
+This was not fair, and Fritz felt that it was not fair. He had proposed to stay there all night, nor even to hurry Lotta. It had been her special request to him. But he was a man, and it behoved him to bear this.
+
+“But I am hungry too,” he said, “and I want to have some supper.”
+
+“Then why on earth don't you eat it?
+
+
+################################################################################
+#  TRUE POSITIVES   (AI text correctly classified)
+#  (3 samples)
+################################################################################
+
+────────────────────────────────────────────────────────────────────────────────
+[TP] Sample #113  |  True: AI-Generated  |  Pred: AI-Generated  |  Conf: 0.5067
+Words: 461  |  Chars: 2804
+────────────────────────────────────────────────────────────────────────────────
+Sandra Clopine, a name that might not ring a bell unless you're knee-deep in the 1987 collection of ecclesiastical writings, pens an article that's got everyone talking—and not necessarily for the right reasons. She delves into the nuances of Christian lifestyle and ministries, with grammar as loose as a leaf in the wind. Her jumbled sentences have a peculiar charm, particularly as she meanders through theological landscapes before circling back with a brusque reminder of the supposed topic: isolation and the tale of a leper with some dubious prayer practices. It's almost as if the story's protagonist is more of a consequence of friable theology rather than a subject worthy of direct focus.
+
+Conducting a word count analysis on the Pentecostal cadre of language, one stumbles upon an intriguing detail—mentions of God and Jesus are numerous, yet the Holy Spirit gets left out in the cold. It's as if the third party of the Holy Trinity has been ghosted. How did no one pick up on this? Maybe a clerical oversight? Anyhow, Clopine doesn't just pool her resources to talk about prayer. No, she gives props to the Benevolence Department. She waves their flag like it's the last baton at a relay race, sharing how they exemplify a proper Christian life. They don't just preach on Sundays but do the work every day, and 'thanks' is more like the vernacular they pass around instead of the stiff 'thank you'.
+
+Then there's the social issue she slips in, like a folded note into a textbook—Christians just ain't looking out for each other's tangible needs. You've got to wonder why folks in the pews are so wrapped up in pie-in-the-sky aims when the sister next to them needs more earthly assistance, groceries maybe, or a ride to the doctor. Clopine plays secretary for the Women's Ministries Department with seamless pride, offering her narrative as a subtle vehicle to elevate the cause, her words flowing to support this noble crew of women who, like her, understand that God and ministry are intertwined like fine thread in a tapestry.
+
+Let's not forget about Dresselhaus and that other not-so-uncommon topic: isolation. Her article titled 'The Pain of Isolation' intersects somewhere in the grid of this 1987 ensemble of thought. She ain't no journalist by formal training, and it shows, with content that resembles a patchwork more than a cohesive wardrobe. Yet each stitch seems purposely loose but connects somehow. You start to wonder whether isolation's the true leper in today’s narrative, with folks wrapping themselves in theology that perches dangerously close to echo chambers. In the end, Clopine circles back on sandaled feet to something like understood ethos or community cohesion, leaving a final echo of jabbered insights, skittering across pages with its own unsanctioned rhythm.
+
+────────────────────────────────────────────────────────────────────────────────
+[TP] Sample #201  |  True: AI-Generated  |  Pred: AI-Generated  |  Conf: 0.9950
+Words: 268  |  Chars: 1670
+────────────────────────────────────────────────────────────────────────────────
+The mascot incident between Ohio University (OU) and Ohio State University sparked contrasting viewpoints, revealing a complex tapestry of tradition, rivalry, and humor. John Bailes, a former OU mascot, expressed deep concern over the incident, stating, “As a former mascot, it pains me to see this kind of behavior. It brings shame to the legacy of all those who wore the costume with pride." Bailes argued that the selection process for mascots had become too lax, potentially leading to individuals ill-equipped to handle the responsibility of representing the university. He believed the attack on Brutus, the Ohio State mascot, was unprofessional and reflected poorly on OU's image.
+
+Terry Smith, an OU alumnus, offered a starkly different perspective, choosing to view the incident through a more lighthearted lens. “It was a tough week for Athens County,” Smith recalled. “News about the factory closing had everyone down. The mascot incident, though maybe a little over the top, gave people something to laugh about.” Smith argued that the attack was clearly in jest, a playful jab at their rival institution, and not intended to cause harm or shame. He emphasized the vast difference in size and budget between OU and Ohio State, particularly within their football programs, suggesting the incident was a way for the underdog to poke fun at the giant. He encouraged readers to maintain perspective, stating, “There are wars going on, people struggling to put food on the table. A little mascot scuffle shouldn't keep us up at night.” Ultimately, the incident, while momentarily shocking, caused no lasting harm and provided a fleeting moment of levity for fans.
+
+────────────────────────────────────────────────────────────────────────────────
+[TP] Sample #345  |  True: AI-Generated  |  Pred: AI-Generated  |  Conf: 0.9998
+Words: 277  |  Chars: 1990
+────────────────────────────────────────────────────────────────────────────────
+Racial acceptance and individual recognition play pivotal roles in Mark Twain's masterpiece, "The Adventures of Huckleberry Finn." Throughout the novel, characters exhibit a deep-seated unwillingness to accept the Other, reflecting prevalent prejudice and racism in society. Initially, Huck sees all slaves as indistinguishable, embodying systemic racism that dehumanizes individuals based on skin color. However, as Huck embarks on his journey down the Mississippi River with Jim, a runaway slave, he begins to observe Jim's individuality and inherent humanity.
+
+Jim emerges as a noble, kind, and selfless character, standing in stark contrast to societal discrimination and derogatory stereotypes against African Americans. Twain masterfully crafts a poignant narrative that delineates Huck's evolving perception of Jim, showcasing a transformative arc from ignorance to enlightenment. A poignant turning point occurs when Huck, torn between societal expectations and personal morals, chooses not to betray Jim by sending a letter informing his owner of his whereabouts. Twain vividly captures Huck's internal conflict in a moving passage, underscoring the protagonist's moral dilemma and burgeoning empathy towards Jim.
+
+As Huck reflects on his shared experiences and emotional bond with Jim, he undergoes a profound realization that transcends societal prejudices and ingrained racism. Through personalized narrative experiences and introspective reflections, Twain invites readers to join Huck on his path towards racial acceptance and individual recognition. Ultimately, Huck recognizes Jim as a true friend and stands against prevailing racist beliefs, showcasing the power of human connection and empathy in transcending societal barriers. "The Adventures of Huckleberry Finn" serves as a timeless testament to the transformative power of compassion and understanding, urging readers to confront their biases and embrace the inherent dignity of every individual, regardless of race.
+
+
+################################################################################
+#  TRUE NEGATIVES   (Human text correctly classified)
+#  (3 samples)
+################################################################################
+
+────────────────────────────────────────────────────────────────────────────────
+[TN] Sample #2777  |  True: Human-Written  |  Pred: Human-Written  |  Conf: 0.5048
+Words: 376  |  Chars: 2437
+────────────────────────────────────────────────────────────────────────────────
+Judge: Kenosha shooter can’t associate with supremacists
+
+KENOSHA, Wis. (AP) — An 18-year-old Illinois teen charged with fatally shooting two people during a protest in southeastern Wisconsin last year is prohibited from associating with known white supremacists under a judge’s recently modified bail conditions.
+
+Kyle Rittenhouse was 17 during the Aug. 25 demonstration in Kenosha, Wisconsin, as hundreds were protesting the police shooting of Jacob Blake, a Black man. Rittenhouse has been charged with multiple counts, including reckless and intentional homicide, endangerment and being a minor in possession of a firearm.
+
+Prosecutors allege Rittenhouse, who is white, left his home in Antioch, Illinois, and traveled to Kenosha to answer a call for militia to protect businesses. Kenosha was in the throes of several nights of chaotic street demonstrations after a white officer shot Blake in the back during a domestic disturbance, leaving Blake paralyzed.
+
+Rittenhouse opened fire with an assault-style rifle during the protest, killing Joseph Rosenbaum and Anthony Huber and wounding Gaige Grosskreutz, authorities said. Rittenhouse has pleaded not guilty to all counts and argued he fired in self-defense. Conservatives have rallied around him, generating enough money to make his $2 million cash bail.
+
+According to online court records, a Wisconsin judge modified Rittenhouse’s conditions of release on Friday to note Rittenhouse “shall not knowingly have conduct with any person or group of persons known to harm, threaten, harass or menace others on the basis of their race, beliefs on the subject of religion, color, national origin, or gender.”
+
+He is also barred from possessing and consuming alcohol and from having firearms.
+
+Prosecutors had requested the modifications after Rittenhouse was seen drinking at a bar in the southeastern Wisconsin city of Mount Pleasant, about 25 miles (40 kilometers) south of Milwaukee, earlier this month. The legal drinking age is 21, but in Wisconsin, Rittenhouse could legally drink alcohol because he was with his mother.
+
+According to WMTV, prosecutors wrote in their request that Rittenhouse also posed for a photo outside Pudgy’s Pub with two men as they made the “OK” sign with their hands, a symbol used by white supremacists. Prosecutors also alleged five men at the tavern serenaded Rittenhouse with a song that has become the anthem of the Proud Boys, a neo-fascist group.
+
+────────────────────────────────────────────────────────────────────────────────
+[TN] Sample #1182  |  True: Human-Written  |  Pred: Human-Written  |  Conf: 0.9882
+Words: 879  |  Chars: 4997
+────────────────────────────────────────────────────────────────────────────────
+KILBOGIE MANSE
+
+Ministers there were in the great strath so orderly that they kept their sealing-wax in one drawer and their string in another, while their sermons were arranged under the books of the Bible, and tied with green silk. Dr. Dowbiggin, though a dull man and of a heavy carriage, could find in an instant the original draft of a motion on instrumental music he made in the Presbytery of Muirtown in the year '59, and could also give the exact page in the blue-books for every word he had uttered in the famous case when he showed that the use of an harmonium to train MacWheep's choir was a return to the bondage of Old Testament worship. His collection of pamphlets was supposed to be unique, and was a terror to controversialists, no man knowing when a rash utterance on the bottomless mystery of "spiritual independence" might not be produced from the Doctor's coat-tail pocket. He retired to rest at 10.15, and rose at six, settling the subject of his next sermon on Sabbath evening, and finishing the first head before breakfast on Monday morning. He had three hat–ne for funerals, one for marriages, one for ordinary occasion–nd has returned from the Presbytery door to brush his coat. Morning prayers in Dr. Dowbiggin's house were at 8.5, and the wrath of the Doctor was so dangerous that one probationer staying at the manse, and not quite independent of influence, did not venture to undress, but snatched a fearful doze sitting upright on a cane-bottomed chair, lest he should not be in at the psalm. Young ministers of untidy habits regarded Dr. Dowbiggin's study with despair, and did not recover their spirits till they were out of Muirtown. Once only did this eminent man visit the manse of Kilbogie, and in favourable moments after dinner he would give his choicer experiences.
+
+"It is my invariable custom to examine the bed to see that everything is in order, and any one sleeping in Kilbogie Manse will find the good of such a precaution. I trust that I am not a luxurious perso–t would ill become one who came out in '4–ut I have certainly become accustomed to the use of sheets. When I saw there were none on the bed, I declined to sleep without them, and I indicated my mind very distinctly on the condition of the manse.
+
+"Would you believe it?" the Doctor used to go on. "Saunderson explained, as if it were a usual occurrence, that he had given away all the spare linen in his house to a girl that had to marry in . . . urgent circumstances, and had forgotten to get more. And what do you think did he offer as a substitute for sheets?" No one could even imagine what might not occur to the mind of Saunderson.
+
+"Towels, as I am an honourable man; a collection of towels, as he put it, 'skilfully attached together, might make a pleasant covering.' That is the first and last time I ever slept in the Free Church Manse of Kilbogie. As regards Saunderson's study, I will guarantee that the like of it cannot be found within Scotland;" and at the very thought of it that exact and methodical ecclesiastic realized the limitations of language.
+
+His boys boasted of the Rabbi's study as something that touched genius in its magnificent disorderliness, and Carmichael was so proud of it that he took me to see it as to a shrine. One whiff of its atmosphere as you entered the door gave an appetite and raised the highest expectations. For any bookman can estimate a library by scen–f an expert he could even write out a catalogue of the books and sketch the appearance of the owner. Heavy odour of polished mahogany, Brussels carpets, damask curtains, and tablecloths; then the books are kept within glass, consist of sets of standard works in half calf, and the owner will give you their cost wholesale to a farthing. Faint fragrance of delicate flowers, and Russia leather, with a hint of cigarettes; prepare yourself for a marvellous wall-paper, etchings, bits of oak, limited editions, and a man in a velvet coat. Smell of paste and cloth binding and general newness means yesterday's books and a reviewer racing through novels with a paper-knife. Those are only book-rooms by courtesy, and never can satisfy any one who has breathed the sacred air. It is a rich and strong spirit, not only filling the room, but pouring out from the door and possessing the hall, redeeming an opposite dining-room from grossness, and a more distant drawing-room from frivolity, and even lending a goodly flavour to bedrooms on upper floors. It is distilled from curious old duodecimos packed on high shelves out of sight, and blows over folios, with large clasps, that once stood in monastery libraries, and gathers a subtle sweetness from parchments that were illuminated in ancient scriptoriums that are now grass-grown, and it is fortified with good old musty calf. The wind was from the right quarter on the first day I visited Kilbogie Manse, and as we went up the garden walk the Rabbi's library already bade us welcome, and assured us of our reward for a ten-miles' walk.
+
+────────────────────────────────────────────────────────────────────────────────
+[TN] Sample #1706  |  True: Human-Written  |  Pred: Human-Written  |  Conf: 0.9995
+Words: 637  |  Chars: 3587
+────────────────────────────────────────────────────────────────────────────────
+As no one was injured, and Barney needed a good rest, he finally turned in and fell asleep.
+
+Frank then relieved his sable friend of the wheel.
+
+“We will assume the first watch,” he suggested.
+
+“To be sho’,” assented Pomp. “Am yo’ satisfied wif her, Massa Frank?”
+
+“Yes; the machine is certainly the greatest invention I have ever turned out. And she’s the simplest kind of an air-ship to work. It is only necessary to elevate the angle of the propeller plane, drive her faster, and ascend to any height. To go down, the impinging edge of the forward plane is simply depressed, and she descends. To remain at a fixed altitude we have only to keep the rudder perfectly horizontal.”
+
+“No gas bags to bust wif dis high flyer.”
+
+“And as long as our mechanism operates she’ll go ahead.”
+
+“But s’posin’ de propellers done stop?”
+
+“She would fall gently, as her planes would act on the wind like parachutes,” replied Frank, promptly.
+
+“Dat make her safer yet, don’ it, chile?”
+
+“Of course,” Frank assented, with a nod.
+
+“Yo’ gwine straight to de Gulf of Mexico?”
+
+“I am. In two or three days we’ll reach it, too.”
+
+“Dat am if nuffin’ happen, sah.”
+
+Frank nodded and smiled, and examined the electric motors to see that the current did not vary.
+
+The dynamo was working under full load of five hundred volts, with an output of thirty kilowatts at the terminals, and as the gloom of night had fallen, Frank turned one of the switches.
+
+It sent the electric current into the searchlight, and a brilliant flood of fifty thousand candle power light gushed out.
+
+A funnel-shaped streak of white light was projected a mile ahead by the powerful lens, and the barometer showed the inventor that they had gone up to a height of nine hundred and sixty rods, or three miles.
+
+People on the earth imagined the searchlight was a comet with an extremely long tail, when the clouds did not conceal its flight across the firmament.
+
+Although the wind was dead ahead, and the strata they were in blew at the velocity of fifty miles an hour, the Jove was forging into it at the rate of forty miles an hour.
+
+Frank depressed the rudder, and the machine slowly drifted downward, as she was then in an extremely cold region.
+
+At two o’clock Zamora and Barney relieved the inventor and the coon, who thereupon turned in.
+
+The airship traveled stiffly, steadily and well for two days, traversing the continent in a southerly direction and passing the most diversified scenery.
+
+When night fell upon the scene again the sky had a dark, ominous appearance.
+
+Indeed, Frank realized that as they were in the tropical cyclone region he had cause to fear a heavy storm, and for that reason he refused to retire.
+
+Barney remained up with him that night.
+
+Toward midnight the airship stood at an altitude of 5,280 feet in the air, when a jet-black cloud was encountered.
+
+She was rushing toward it, and the cloud ran at her.
+
+In a moment she was shot into the middle of it.
+
+Her entrance into the cloud seemed to agitate it.
+
+At first the motion was easy, but gradually it intensified, and began to shake and toss the Jove.
+
+Then it began to whirl.
+
+Soon this motion grew furious.
+
+The airship was checked in its flight, and spun around with the gyrating cloud at an appalling speed.
+
+“A cyclone!” gasped Frank, in alarm.
+
+“Look out!” yelled Barney. “We’re upsettin’!”
+
+The Jove was suddenly hurled high up into the air like a mere wisp of straw in the terrible blast.
+
+It was then dashed downward by a reacting gust, and as it fell, it swung over upon its side and suddenly capsized.
+
+A scene of terrible confusion followed.
+

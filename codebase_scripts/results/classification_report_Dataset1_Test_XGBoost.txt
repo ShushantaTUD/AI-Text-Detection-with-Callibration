@@ -1,0 +1,16 @@
+Classification Report for Dataset1_Test_XGBoost
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human       0.96      0.95      0.95      1277
+AI-Generated       0.97      0.98      0.97      2312
+
+    accuracy                           0.97      3589
+   macro avg       0.97      0.96      0.96      3589
+weighted avg       0.97      0.97      0.97      3589
+
+
+Confusion Matrix:
+[[1209   68]
+ [  51 2261]]

@@ -1,0 +1,9 @@
+================================================================================
+Sample #465  |  Category: TN
+True Label: Human-Written  |  Predicted: Human-Written  |  Confidence: 0.5003
+================================================================================
+
+It 's not called " paying taxes . " It 's called " filing a tax return . " People are just sloppy when discussing some subject because you know what they mean .
+
+================================================================================
+Text length: 160 characters, 34 words

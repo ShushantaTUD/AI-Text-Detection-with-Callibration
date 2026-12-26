@@ -1,0 +1,16 @@
+Classification Report for XGBoost_D1
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human       0.27      0.93      0.41      1000
+AI-Generated       0.98      0.63      0.77      7000
+
+    accuracy                           0.67      8000
+   macro avg       0.63      0.78      0.59      8000
+weighted avg       0.89      0.67      0.73      8000
+
+
+Confusion Matrix:
+[[ 931   69]
+ [2574 4426]]

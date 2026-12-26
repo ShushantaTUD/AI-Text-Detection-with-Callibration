@@ -1,0 +1,16 @@
+Classification Report for CrossAvg_SVM_on_Independent
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human       0.92      0.19      0.31      1000
+AI-Generated       0.90      1.00      0.94      7000
+
+    accuracy                           0.90      8000
+   macro avg       0.91      0.59      0.63      8000
+weighted avg       0.90      0.90      0.87      8000
+
+
+Confusion Matrix:
+[[ 189  811]
+ [  17 6983]]

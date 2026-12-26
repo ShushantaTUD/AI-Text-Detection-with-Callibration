@@ -1,0 +1,23 @@
+Classification Report: CrossAvg_Random_Forest_on_Ghostbuster
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human     0.2172    0.7790    0.3397      1000
+AI-Generated     0.9499    0.5990    0.7347      7000
+
+    accuracy                         0.6215      8000
+   macro avg     0.5836    0.6890    0.5372      8000
+weighted avg     0.8583    0.6215    0.6853      8000
+
+
+Confusion Matrix:
+--------------------------------------------------------------------------------
+
+[[ 779  221]
+ [2807 4193]]
+
+                Predicted
+              Human  AI-Gen
+Actual Human     779    221
+       AI-Gen   2807   4193

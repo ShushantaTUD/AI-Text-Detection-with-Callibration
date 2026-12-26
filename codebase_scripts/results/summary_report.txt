@@ -1,0 +1,81 @@
+================================================================================
+CROSS-DATASET ENSEMBLE EVALUATION ON GHOSTBUSTER
+================================================================================
+
+Test Dataset: Independent_Test_Ghostbuster
+Timestamp: 2026-02-12T22:13:19.402640
+
+FULL PERFORMANCE SUMMARY (Sorted by F1 Score)
+--------------------------------------------------------------------------------
+
+                                Strategy       F1  Precision   Recall  Accuracy      AUC
+                           cross_avg_SVM 0.933390   0.930936 0.935857  0.883125 0.832351
+                combined_ensemble_SVM_D1 0.928765   0.926257 0.931286  0.875000 0.739320
+                   dataset1_ensemble_SVM 0.928765   0.926257 0.931286  0.875000 0.739320
+                combined_ensemble_SVM_D2 0.922077   0.943224 0.901857  0.866625 0.883200
+                   dataset2_ensemble_SVM 0.922077   0.943224 0.901857  0.866625 0.883200
+              dataset1_ensemble_ensemble 0.914717   0.930535 0.899429  0.853250 0.783176
+           cross_avg_Logistic Regression 0.910347   0.948166 0.875429  0.849125 0.874119
+   dataset1_ensemble_Logistic Regression 0.909320   0.943617 0.877429  0.846875 0.841926
+combined_ensemble_Logistic Regression_D1 0.909320   0.943617 0.877429  0.846875 0.841926
+      combined_ensemble_Random Forest_D1 0.901334   0.904837 0.897857  0.828000 0.685978
+         dataset1_ensemble_Random Forest 0.901334   0.904837 0.897857  0.828000 0.685978
+              combined_ensemble_ensemble 0.893401   0.951121 0.842286  0.824125 0.857875
+   dataset2_ensemble_Logistic Regression 0.862416   0.957621 0.784429  0.781000 0.854091
+combined_ensemble_Logistic Regression_D2 0.862416   0.957621 0.784429  0.781000 0.854091
+              dataset2_ensemble_ensemble 0.776949   0.971894 0.647143  0.674875 0.857951
+                 cross_avg_Random Forest 0.734712   0.949932 0.599000  0.621500 0.778350
+            combined_ensemble_XGBoost_D2 0.699320   0.957764 0.550714  0.585625 0.786146
+               dataset2_ensemble_XGBoost 0.699320   0.957764 0.550714  0.585625 0.786146
+         dataset2_ensemble_Random Forest 0.614981   0.961130 0.452143  0.504625 0.758339
+      combined_ensemble_Random Forest_D2 0.614981   0.961130 0.452143  0.504625 0.758339
+                       cross_avg_XGBoost 0.565363   0.915281 0.409000  0.449750 0.648147
+            combined_ensemble_XGBoost_D1 0.480777   0.845683 0.335857  0.365250 0.461114
+               dataset1_ensemble_XGBoost 0.480777   0.845683 0.335857  0.365250 0.461114
+
+================================================================================
+ENSEMBLE-ONLY COMPARISON
+================================================================================
+
+                                Strategy       F1  Precision   Recall  Accuracy      AUC
+                combined_ensemble_SVM_D1 0.928765   0.926257 0.931286  0.875000 0.739320
+                   dataset1_ensemble_SVM 0.928765   0.926257 0.931286  0.875000 0.739320
+                combined_ensemble_SVM_D2 0.922077   0.943224 0.901857  0.866625 0.883200
+                   dataset2_ensemble_SVM 0.922077   0.943224 0.901857  0.866625 0.883200
+              dataset1_ensemble_ensemble 0.914717   0.930535 0.899429  0.853250 0.783176
+   dataset1_ensemble_Logistic Regression 0.909320   0.943617 0.877429  0.846875 0.841926
+combined_ensemble_Logistic Regression_D1 0.909320   0.943617 0.877429  0.846875 0.841926
+      combined_ensemble_Random Forest_D1 0.901334   0.904837 0.897857  0.828000 0.685978
+         dataset1_ensemble_Random Forest 0.901334   0.904837 0.897857  0.828000 0.685978
+              combined_ensemble_ensemble 0.893401   0.951121 0.842286  0.824125 0.857875
+   dataset2_ensemble_Logistic Regression 0.862416   0.957621 0.784429  0.781000 0.854091
+combined_ensemble_Logistic Regression_D2 0.862416   0.957621 0.784429  0.781000 0.854091
+              dataset2_ensemble_ensemble 0.776949   0.971894 0.647143  0.674875 0.857951
+            combined_ensemble_XGBoost_D2 0.699320   0.957764 0.550714  0.585625 0.786146
+               dataset2_ensemble_XGBoost 0.699320   0.957764 0.550714  0.585625 0.786146
+         dataset2_ensemble_Random Forest 0.614981   0.961130 0.452143  0.504625 0.758339
+      combined_ensemble_Random Forest_D2 0.614981   0.961130 0.452143  0.504625 0.758339
+            combined_ensemble_XGBoost_D1 0.480777   0.845683 0.335857  0.365250 0.461114
+               dataset1_ensemble_XGBoost 0.480777   0.845683 0.335857  0.365250 0.461114
+
+================================================================================
+BEST PERFORMING STRATEGY (Overall)
+================================================================================
+
+Strategy: cross_avg_SVM
+F1 Score:  0.9334
+Precision: 0.9309
+Recall:    0.9359
+Accuracy:  0.8831
+AUC:       0.8324
+
+================================================================================
+BEST PERFORMING ENSEMBLE
+================================================================================
+
+Strategy: combined_ensemble_SVM_D1
+F1 Score:  0.9288
+Precision: 0.9263
+Recall:    0.9313
+Accuracy:  0.8750
+AUC:       0.7393

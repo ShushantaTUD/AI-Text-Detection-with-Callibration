@@ -1,0 +1,5 @@
+Model,Mean F1,Std F1,p-value (vs best),Significant?,p-value (t-test vs best),p-value (Wilcoxon vs best)
+XGBoost,0.8644,0.0054,—,(reference),,
+Random Forest,0.8545,0.0058,,Yes,0.000542,0.003906
+Logistic Regression,0.8022,0.0072,,Yes,0.000000,0.001953
+SVM,0.8605,0.0035,,No,0.073962,0.037109

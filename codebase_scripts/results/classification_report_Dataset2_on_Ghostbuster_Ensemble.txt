@@ -1,0 +1,23 @@
+Classification Report: Dataset2_on_Ghostbuster_Ensemble
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human     0.2603    0.8690    0.4006      1000
+AI-Generated     0.9719    0.6471    0.7769      7000
+
+    accuracy                         0.6749      8000
+   macro avg     0.6161    0.7581    0.5888      8000
+weighted avg     0.8829    0.6749    0.7299      8000
+
+
+Confusion Matrix:
+--------------------------------------------------------------------------------
+
+[[ 869  131]
+ [2470 4530]]
+
+                Predicted
+              Human  AI-Gen
+Actual Human     869    131
+       AI-Gen   2470   4530

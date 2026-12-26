@@ -1,0 +1,23 @@
+Classification Report: CrossAvg_XGBoost_on_Ghostbuster
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human     0.1509    0.7350    0.2503      1000
+AI-Generated     0.9153    0.4090    0.5654      7000
+
+    accuracy                         0.4497      8000
+   macro avg     0.5331    0.5720    0.4079      8000
+weighted avg     0.8197    0.4497    0.5260      8000
+
+
+Confusion Matrix:
+--------------------------------------------------------------------------------
+
+[[ 735  265]
+ [4137 2863]]
+
+                Predicted
+              Human  AI-Gen
+Actual Human     735    265
+       AI-Gen   4137   2863

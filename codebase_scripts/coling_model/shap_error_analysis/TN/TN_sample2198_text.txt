@@ -1,0 +1,9 @@
+================================================================================
+Sample #2198  |  Category: TN
+True Label: Human-Written  |  Predicted: Human-Written  |  Confidence: 0.7489
+================================================================================
+
+Mincemeat is a mixture of chopped dried fruit , distilled spirits and spices , and sometimes beef suet , beef , or venison .
+
+================================================================================
+Text length: 124 characters, 24 words

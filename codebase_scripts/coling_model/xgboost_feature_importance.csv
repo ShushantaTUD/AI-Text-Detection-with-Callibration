@@ -1,0 +1,31 @@
+Feature,feature_code,Importance
+Repetition Rate,repetition_rate,0.103214614
+Paragraph Count,paragraph_count,0.08318387
+Word Entropy,word_entropy,0.066333964
+Sentence Length Variation,sentence_length_variation,0.06333384
+Hapax Legomena Ratio,hapax_ratio,0.060495224
+Unique Word Count,unique_word_count,0.052842155
+GZIP Compression Ratio,gzip_ratio,0.050904844
+POS 4-gram Variety,pos_4gram_variety,0.04993422
+Flesch Reading Ease,flesch_reading_ease,0.047496516
+Word Count,word_count,0.036426924
+Sentence Length Difference,sentence_length_difference,0.03330279
+Sentence Complexity,sentence_complexity,0.03247171
+POS 2-gram Variety,pos_2gram_variety,0.029405573
+POS Tag Diversity,pos_diversity,0.027415933
+POS 3-gram Variety,pos_3gram_variety,0.026742062
+Character Count,character_count,0.02423164
+Type-Token Ratio,type_token_ratio,0.02408887
+Paragraph Coherence,paragraph_coherence_consistency,0.023544049
+Stopword Count,stopword_count,0.023538567
+Punctuation Count,punctuation_count,0.021255957
+Specificity Score,specificity_score,0.019389356
+Transition Variety,transition_variety_score,0.018479303
+Question-Statement Ratio,question_stmt_ratio,0.016250601
+Figurative Language Score,figurative_language_score,0.014451274
+Discourse Marker Count,discourse_marker_count,0.013910871
+Pronoun Ratio,pronoun_ratio,0.013086167
+Modal Verb Frequency,modal_freq,0.0126337465
+Sentiment Subjectivity,sentiment_subjectivity,0.0116352895
+Grammatical Mistakes,grammatical_mistakes,0.0
+Clause-Sentence Ratio,clause_sentence_ratio,0.0

@@ -1,0 +1,16 @@
+Classification Report for Dataset1_Test_SVM
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human       0.90      0.79      0.84      1277
+AI-Generated       0.89      0.95      0.92      2312
+
+    accuracy                           0.90      3589
+   macro avg       0.90      0.87      0.88      3589
+weighted avg       0.90      0.90      0.89      3589
+
+
+Confusion Matrix:
+[[1015  262]
+ [ 113 2199]]

@@ -1,0 +1,16 @@
+Classification Report for Dataset2_Test_Ensemble
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human       0.83      0.28      0.42      3720
+AI-Generated       0.69      0.96      0.81      6280
+
+    accuracy                           0.71     10000
+   macro avg       0.76      0.62      0.61     10000
+weighted avg       0.74      0.71      0.66     10000
+
+
+Confusion Matrix:
+[[1055 2665]
+ [ 223 6057]]

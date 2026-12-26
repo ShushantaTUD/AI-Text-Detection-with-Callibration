@@ -1,0 +1,16 @@
+Classification Report for SVM_D1
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human       0.93      0.13      0.22      1000
+AI-Generated       0.89      1.00      0.94      7000
+
+    accuracy                           0.89      8000
+   macro avg       0.91      0.56      0.58      8000
+weighted avg       0.89      0.89      0.85      8000
+
+
+Confusion Matrix:
+[[ 126  874]
+ [   9 6991]]

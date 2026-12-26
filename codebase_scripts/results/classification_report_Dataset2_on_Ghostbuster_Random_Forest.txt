@@ -1,0 +1,23 @@
+Classification Report: Dataset2_on_Ghostbuster_Random_Forest
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human     0.1853    0.8720    0.3056      1000
+AI-Generated     0.9611    0.4521    0.6150      7000
+
+    accuracy                         0.5046      8000
+   macro avg     0.5732    0.6621    0.4603      8000
+weighted avg     0.8641    0.5046    0.5763      8000
+
+
+Confusion Matrix:
+--------------------------------------------------------------------------------
+
+[[ 872  128]
+ [3835 3165]]
+
+                Predicted
+              Human  AI-Gen
+Actual Human     872    128
+       AI-Gen   3835   3165

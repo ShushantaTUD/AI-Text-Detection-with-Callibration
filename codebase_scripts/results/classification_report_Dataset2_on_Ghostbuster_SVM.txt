@@ -1,0 +1,23 @@
+Classification Report: Dataset2_on_Ghostbuster_SVM
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human     0.4744    0.6200    0.5375      1000
+AI-Generated     0.9432    0.9019    0.9221      7000
+
+    accuracy                         0.8666      8000
+   macro avg     0.7088    0.7609    0.7298      8000
+weighted avg     0.8846    0.8666    0.8740      8000
+
+
+Confusion Matrix:
+--------------------------------------------------------------------------------
+
+[[ 620  380]
+ [ 687 6313]]
+
+                Predicted
+              Human  AI-Gen
+Actual Human     620    380
+       AI-Gen    687   6313

@@ -1,0 +1,31 @@
+Feature,feature_code,Importance
+POS Tag Diversity,pos_diversity,0.46726945
+Sentence Length Variation,sentence_length_variation,0.08247178
+POS 2-gram Variety,pos_2gram_variety,0.035414595
+Sentence Complexity,sentence_complexity,0.025823828
+Character Count,character_count,0.02424399
+POS 3-gram Variety,pos_3gram_variety,0.024002068
+Hapax Legomena Ratio,hapax_ratio,0.023936586
+Flesch Reading Ease,flesch_reading_ease,0.021056795
+Sentiment Subjectivity,sentiment_subjectivity,0.019569507
+Grammatical Mistakes,grammatical_mistakes,0.018591188
+Sentence Length Difference,sentence_length_difference,0.018343797
+Punctuation Count,punctuation_count,0.01824521
+Type-Token Ratio,type_token_ratio,0.01688338
+Paragraph Count,paragraph_count,0.016688121
+Stopword Count,stopword_count,0.01625792
+POS 4-gram Variety,pos_4gram_variety,0.016205084
+Specificity Score,specificity_score,0.016056355
+Word Entropy,word_entropy,0.014277227
+Word Count,word_count,0.01410219
+Repetition Rate,repetition_rate,0.013632648
+Pronoun Ratio,pronoun_ratio,0.013360241
+Figurative Language Score,figurative_language_score,0.013356699
+GZIP Compression Ratio,gzip_ratio,0.0120232375
+Discourse Marker Count,discourse_marker_count,0.009569096
+Question-Statement Ratio,question_stmt_ratio,0.009225165
+Transition Variety,transition_variety_score,0.009137692
+Clause-Sentence Ratio,clause_sentence_ratio,0.00824759
+Unique Word Count,unique_word_count,0.008189848
+Paragraph Coherence,paragraph_coherence_consistency,0.007232936
+Modal Verb Frequency,modal_freq,0.006585804

@@ -1,0 +1,29 @@
+================================================================================
+Sample #5415  |  Category: TP
+True Label: AI-Generated  |  Predicted: AI-Generated  |  Confidence: 0.5000
+================================================================================
+
+Leasburg, North Carolina is a town in Montgomery County, North Carolina, United States. The population was 386 at the 2010 census. 
+
+**History**
+
+The community was founded as a railroad town in the late 19th century, named after a prominent member of the local railroad family. 
+
+**Geography**
+
+Leasburg is located at 35°07′36″N 79°17′30″W / 35.12667°N 79.29167°W / 35.12667;
+
+-79.29167 (35.12667, -79.29167).[1]
+
+It is situated in the Piedmont region of the state and lies along the Uwharrie National Forest. The Uwharrie River flows nearby. 
+
+According to the United States Census Bureau, the town has a total area of 1.0 square mile (2.6 km²), of which, 1.0 square mile (2.6 km²) of it is land and 0.04 square miles (0.1 km²) is water. 
+
+**Demographics**
+
+As of the census of 2000, there were 389 people, 150 households, and 108 families residing in the town. The population density was 389.0 people per square mile (149.8/km²). There were 167 housing units at an average density of 167.0 per square mile (64.5/km²). The racial makeup of the town was 77.07% White, 20.41% African American, 0.51% from other races, and 2.01% from two or more races. Hispanic or Latino of any race were 1.54% of the population.
+
+There were 150 households out of which 30.7% had children under the age of 18 living with them, 56.0% were married couples living together, 9.3% had a female householder with no husband present, and 30.7% were non-families. 27.3% of all households were made up of individuals and
+
+================================================================================
+Text length: 1492 characters, 246 words

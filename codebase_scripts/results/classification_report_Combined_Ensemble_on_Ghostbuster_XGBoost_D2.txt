@@ -1,0 +1,23 @@
+Classification Report: Combined_Ensemble_on_Ghostbuster_XGBoost_D2
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human     0.2088    0.8300    0.3337      1000
+AI-Generated     0.9578    0.5507    0.6993      7000
+
+    accuracy                         0.5856      8000
+   macro avg     0.5833    0.6904    0.5165      8000
+weighted avg     0.8641    0.5856    0.6536      8000
+
+
+Confusion Matrix:
+--------------------------------------------------------------------------------
+
+[[ 830  170]
+ [3145 3855]]
+
+                Predicted
+              Human  AI-Gen
+Actual Human     830    170
+       AI-Gen   3145   3855

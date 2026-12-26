@@ -1,0 +1,23 @@
+Classification Report: Dataset1_on_Ghostbuster_Logistic_Regression
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human     0.4245    0.6330    0.5082      1000
+AI-Generated     0.9436    0.8774    0.9093      7000
+
+    accuracy                         0.8469      8000
+   macro avg     0.6841    0.7552    0.7088      8000
+weighted avg     0.8787    0.8469    0.8592      8000
+
+
+Confusion Matrix:
+--------------------------------------------------------------------------------
+
+[[ 633  367]
+ [ 858 6142]]
+
+                Predicted
+              Human  AI-Gen
+Actual Human     633    367
+       AI-Gen    858   6142

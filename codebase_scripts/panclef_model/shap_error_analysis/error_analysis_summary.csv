@@ -1,0 +1,37 @@
+Test_Index,Category,True_Label,Predicted_Label,P(Human),P(AI),Confidence,Text_Preview,Text_Length_Chars,Text_Length_Words
+1994,FN,1,0,0.9869492,0.013050802,0.9869492,"Fritz was put out. He had not at all intended to be ferocious to Lotta, and to be made ferocious in the very beginning of the ball was more than he could bear with equanimity. Of all things, this was ...",4203,803
+1773,FN,1,0,0.8635149,0.13648511,0.8635149,"What an amusing preference my cousin has for ingenious contractions, one would suppose he had a dislike of tedious speech from the way in which he economizes it. And what a curious phrase that is! 'A ...",4150,786
+1083,FN,1,0,0.6840768,0.3159232,0.6840768,"There will be many rumors in our village, some born of malice, others of simple misunderstanding. They will flourish and wither, leave their mark, and be forgotten, like the wildflowers that briefly p...",4553,772
+2754,FN,1,0,0.58873624,0.41126376,0.58873624,"Epic Showdown: Brady and Stafford Set the Stage for an Electrifying NFC Clash
+
+When Tom Brady and Matthew Stafford face off at SoFi Stadium as the Los Angeles Rams take on the Tampa Bay Buccaneers, it...",4561,721
+2015,FN,1,0,0.5010843,0.4989157,0.5010843,"It wuz a mornin' with a grey sky hangin' low, as if makin' peace with the earth after a long night's ponderin'. The folks in the village of Honeysuckle had gathered 'round, their faces a mix'n'match o...",3510,622
+3492,FP,0,1,0.0021287203,0.9978713,0.9978713,"Just as the veteran cannot control his flashbacks nor can an individual who lives fighting depression control the days they feel down. The good news is we can try!
+
+Unlike a bad case of the chicken po...",1495,276
+2085,FP,0,1,0.09533095,0.90466905,0.90466905,"Having received a classical education in England, he returned home and entered the University of Virginia, where, after an extravagant course, followed by reformation at the last extremity, he was gra...",4633,776
+2947,FP,0,1,0.22919142,0.7708086,0.7708086,"Twitter CEO Jack Dorsey explains his vision for social media's future
+
+Twitter CEO Jack Dorsey said Wednesday he envisions his short-message service becoming less centralized over time, a development ...",3959,637
+3506,FP,0,1,0.3517393,0.6482607,0.6482607,"Point of all of this ? There’s two. First, my problem isn’t that I don’t understand that I did wrong and all that goes along with that. Frankly, what I don’t understand is why they didn’t have more of...",1561,288
+2469,FP,0,1,0.49203712,0.5079629,0.5079629,"ZZ Top Bassist Dusty Hill Dies At 72 – Houston Public Media
+
+The legendary bearded bassist played on 15 albums over the Rock and Roll Hall of Fame band’s nearly 50-year history.
+
+Dusty Hill, bearded b...",2341,399
+1706,TN,0,0,0.99952394,0.0004760601,0.99952394,"As no one was injured, and Barney needed a good rest, he finally turned in and fell asleep.
+
+Frank then relieved his sable friend of the wheel.
+
+“We will assume the first watch,” he suggested.
+
+“To be...",3587,637
+1182,TN,0,0,0.98819584,0.011804167,0.98819584,"KILBOGIE MANSE
+
+Ministers there were in the great strath so orderly that they kept their sealing-wax in one drawer and their string in another, while their sermons were arranged under the books of the...",4997,879
+2777,TN,0,0,0.504759,0.495241,0.504759,"Judge: Kenosha shooter can’t associate with supremacists
+
+KENOSHA, Wis. (AP) — An 18-year-old Illinois teen charged with fatally shooting two people during a protest in southeastern Wisconsin last yea...",2437,376
+345,TP,1,1,0.00015294552,0.99984705,0.99984705,"Racial acceptance and individual recognition play pivotal roles in Mark Twain's masterpiece, ""The Adventures of Huckleberry Finn."" Throughout the novel, characters exhibit a deep-seated unwillingness ...",1990,277
+201,TP,1,1,0.0050231814,0.9949768,0.9949768,"The mascot incident between Ohio University (OU) and Ohio State University sparked contrasting viewpoints, revealing a complex tapestry of tradition, rivalry, and humor. John Bailes, a former OU masco...",1670,268
+113,TP,1,1,0.49326628,0.5067337,0.5067337,"Sandra Clopine, a name that might not ring a bell unless you're knee-deep in the 1987 collection of ecclesiastical writings, pens an article that's got everyone talking—and not necessarily for the rig...",2804,461

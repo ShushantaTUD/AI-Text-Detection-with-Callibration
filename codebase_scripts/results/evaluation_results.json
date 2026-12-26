@@ -1,0 +1,392 @@
+{
+  "dataset_name": "Independent_Test_Ghostbuster",
+  "timestamp": "2026-02-12T22:13:19.402640",
+  "strategies": {
+    "dataset1_ensemble": {
+      "individual_models": {
+        "XGBoost": {
+          "accuracy": 0.36525,
+          "precision": 0.8456834532374101,
+          "recall": 0.33585714285714285,
+          "f1": 0.4807770961145194,
+          "auc": 0.46111357142857146
+        },
+        "Random Forest": {
+          "accuracy": 0.828,
+          "precision": 0.9048373164411172,
+          "recall": 0.8978571428571429,
+          "f1": 0.9013337157607916,
+          "auc": 0.6859779285714287
+        },
+        "Logistic Regression": {
+          "accuracy": 0.846875,
+          "precision": 0.9436165309571363,
+          "recall": 0.8774285714285714,
+          "f1": 0.9093197127840699,
+          "auc": 0.8419264285714285
+        },
+        "SVM": {
+          "accuracy": 0.875,
+          "precision": 0.9262574595055414,
+          "recall": 0.9312857142857143,
+          "f1": 0.9287647813078787,
+          "auc": 0.7393198571428572
+        }
+      },
+      "ensemble": {
+        "accuracy": 0.85325,
+        "precision": 0.9305350280815844,
+        "recall": 0.8994285714285715,
+        "f1": 0.9147174197297689,
+        "auc": 0.783176
+      }
+    },
+    "dataset2_ensemble": {
+      "individual_models": {
+        "XGBoost": {
+          "accuracy": 0.585625,
+          "precision": 0.9577639751552796,
+          "recall": 0.5507142857142857,
+          "f1": 0.6993197278911565,
+          "auc": 0.7861455714285714
+        },
+        "Random Forest": {
+          "accuracy": 0.504625,
+          "precision": 0.9611296689948375,
+          "recall": 0.4521428571428571,
+          "f1": 0.6149810550859808,
+          "auc": 0.7583394285714287
+        },
+        "Logistic Regression": {
+          "accuracy": 0.781,
+          "precision": 0.9576212068364144,
+          "recall": 0.7844285714285715,
+          "f1": 0.8624155803361081,
+          "auc": 0.8540914285714286
+        },
+        "SVM": {
+          "accuracy": 0.866625,
+          "precision": 0.9432242641565814,
+          "recall": 0.9018571428571428,
+          "f1": 0.9220769736361645,
+          "auc": 0.8832004285714286
+        }
+      },
+      "ensemble": {
+        "accuracy": 0.674875,
+        "precision": 0.971894443252521,
+        "recall": 0.6471428571428571,
+        "f1": 0.7769488037046566,
+        "auc": 0.8579508571428571
+      }
+    },
+    "cross_dataset_averaging": {
+      "XGBoost": {
+        "accuracy": 0.44975,
+        "precision": 0.9152813299232737,
+        "recall": 0.409,
+        "f1": 0.5653633491311216,
+        "auc": 0.648147
+      },
+      "Random Forest": {
+        "accuracy": 0.6215,
+        "precision": 0.9499320344358858,
+        "recall": 0.599,
+        "f1": 0.7347117574908008,
+        "auc": 0.77835
+      },
+      "Logistic Regression": {
+        "accuracy": 0.849125,
+        "precision": 0.9481664861519418,
+        "recall": 0.8754285714285714,
+        "f1": 0.9103468766248236,
+        "auc": 0.8741190000000001
+      },
+      "SVM": {
+        "accuracy": 0.883125,
+        "precision": 0.9309364786130453,
+        "recall": 0.9358571428571428,
+        "f1": 0.9333903255681414,
+        "auc": 0.8323507142857143
+      }
+    },
+    "combined_ensemble": {
+      "individual_models": {
+        "XGBoost_D1": {
+          "accuracy": 0.36525,
+          "precision": 0.8456834532374101,
+          "recall": 0.33585714285714285,
+          "f1": 0.4807770961145194,
+          "auc": 0.46111357142857146
+        },
+        "Random Forest_D1": {
+          "accuracy": 0.828,
+          "precision": 0.9048373164411172,
+          "recall": 0.8978571428571429,
+          "f1": 0.9013337157607916,
+          "auc": 0.6859779285714287
+        },
+        "Logistic Regression_D1": {
+          "accuracy": 0.846875,
+          "precision": 0.9436165309571363,
+          "recall": 0.8774285714285714,
+          "f1": 0.9093197127840699,
+          "auc": 0.8419264285714285
+        },
+        "SVM_D1": {
+          "accuracy": 0.875,
+          "precision": 0.9262574595055414,
+          "recall": 0.9312857142857143,
+          "f1": 0.9287647813078787,
+          "auc": 0.7393198571428572
+        },
+        "XGBoost_D2": {
+          "accuracy": 0.585625,
+          "precision": 0.9577639751552796,
+          "recall": 0.5507142857142857,
+          "f1": 0.6993197278911565,
+          "auc": 0.7861455714285714
+        },
+        "Random Forest_D2": {
+          "accuracy": 0.504625,
+          "precision": 0.9611296689948375,
+          "recall": 0.4521428571428571,
+          "f1": 0.6149810550859808,
+          "auc": 0.7583394285714287
+        },
+        "Logistic Regression_D2": {
+          "accuracy": 0.781,
+          "precision": 0.9576212068364144,
+          "recall": 0.7844285714285715,
+          "f1": 0.8624155803361081,
+          "auc": 0.8540914285714286
+        },
+        "SVM_D2": {
+          "accuracy": 0.866625,
+          "precision": 0.9432242641565814,
+          "recall": 0.9018571428571428,
+          "f1": 0.9220769736361645,
+          "auc": 0.8832004285714286
+        }
+      },
+      "ensemble": {
+        "accuracy": 0.824125,
+        "precision": 0.9511211485723504,
+        "recall": 0.8422857142857143,
+        "f1": 0.8934010152284264,
+        "auc": 0.8578749999999999
+      }
+    }
+  },
+  "breakdown_by_source": {
+    "claude": {
+      "n_samples": 1000,
+      "strategies": {
+        "dataset1_ensemble": {
+          "f1": 0.8249118683901293,
+          "precision": 1.0,
+          "recall": 0.702,
+          "accuracy": 0.702
+        },
+        "dataset2_ensemble": {
+          "f1": 0.5590778097982709,
+          "precision": 1.0,
+          "recall": 0.388,
+          "accuracy": 0.388
+        },
+        "combined_ensemble": {
+          "f1": 0.7269255251432208,
+          "precision": 1.0,
+          "recall": 0.571,
+          "accuracy": 0.571
+        }
+      }
+    },
+    "gpt": {
+      "n_samples": 1000,
+      "strategies": {
+        "dataset1_ensemble": {
+          "f1": 0.9696032972694487,
+          "precision": 1.0,
+          "recall": 0.941,
+          "accuracy": 0.941
+        },
+        "dataset2_ensemble": {
+          "f1": 0.8950276243093923,
+          "precision": 1.0,
+          "recall": 0.81,
+          "accuracy": 0.81
+        },
+        "combined_ensemble": {
+          "f1": 0.961038961038961,
+          "precision": 1.0,
+          "recall": 0.925,
+          "accuracy": 0.925
+        }
+      }
+    },
+    "gpt_prompt1": {
+      "n_samples": 1000,
+      "strategies": {
+        "dataset1_ensemble": {
+          "f1": 0.9858012170385395,
+          "precision": 1.0,
+          "recall": 0.972,
+          "accuracy": 0.972
+        },
+        "dataset2_ensemble": {
+          "f1": 0.918918918918919,
+          "precision": 1.0,
+          "recall": 0.85,
+          "accuracy": 0.85
+        },
+        "combined_ensemble": {
+          "f1": 0.9743589743589743,
+          "precision": 1.0,
+          "recall": 0.95,
+          "accuracy": 0.95
+        }
+      }
+    },
+    "gpt_prompt2": {
+      "n_samples": 1000,
+      "strategies": {
+        "dataset1_ensemble": {
+          "f1": 0.9621172807472755,
+          "precision": 1.0,
+          "recall": 0.927,
+          "accuracy": 0.927
+        },
+        "dataset2_ensemble": {
+          "f1": 0.8378849506101104,
+          "precision": 1.0,
+          "recall": 0.721,
+          "accuracy": 0.721
+        },
+        "combined_ensemble": {
+          "f1": 0.9339019189765458,
+          "precision": 1.0,
+          "recall": 0.876,
+          "accuracy": 0.876
+        }
+      }
+    },
+    "gpt_semantic": {
+      "n_samples": 1000,
+      "strategies": {
+        "dataset1_ensemble": {
+          "f1": 0.9229940764674206,
+          "precision": 1.0,
+          "recall": 0.857,
+          "accuracy": 0.857
+        },
+        "dataset2_ensemble": {
+          "f1": 0.810232004759072,
+          "precision": 1.0,
+          "recall": 0.681,
+          "accuracy": 0.681
+        },
+        "combined_ensemble": {
+          "f1": 0.8962472406181016,
+          "precision": 1.0,
+          "recall": 0.812,
+          "accuracy": 0.812
+        }
+      }
+    },
+    "gpt_writing": {
+      "n_samples": 1000,
+      "strategies": {
+        "dataset1_ensemble": {
+          "f1": 0.946259220231823,
+          "precision": 1.0,
+          "recall": 0.898,
+          "accuracy": 0.898
+        },
+        "dataset2_ensemble": {
+          "f1": 0.8472622478386167,
+          "precision": 1.0,
+          "recall": 0.735,
+          "accuracy": 0.735
+        },
+        "combined_ensemble": {
+          "f1": 0.9206691851052348,
+          "precision": 1.0,
+          "recall": 0.853,
+          "accuracy": 0.853
+        }
+      }
+    },
+    "human": {
+      "n_samples": 1000,
+      "strategies": {
+        "dataset1_ensemble": {
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "accuracy": 0.53
+        },
+        "dataset2_ensemble": {
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "accuracy": 0.869
+        },
+        "combined_ensemble": {
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "accuracy": 0.697
+        }
+      }
+    },
+    "prompts": {
+      "n_samples": 1000,
+      "strategies": {
+        "dataset1_ensemble": {
+          "f1": 0.9994997498749375,
+          "precision": 1.0,
+          "recall": 0.999,
+          "accuracy": 0.999
+        },
+        "dataset2_ensemble": {
+          "f1": 0.5130111524163569,
+          "precision": 1.0,
+          "recall": 0.345,
+          "accuracy": 0.345
+        },
+        "combined_ensemble": {
+          "f1": 0.9523310633839707,
+          "precision": 1.0,
+          "recall": 0.909,
+          "accuracy": 0.909
+        }
+      }
+    }
+  },
+  "breakdown_by_category": {
+    "wp": {
+      "n_samples": 8000,
+      "strategies": {
+        "dataset1_ensemble": {
+          "f1": 0.9147174197297689,
+          "precision": 0.9305350280815844,
+          "recall": 0.8994285714285715,
+          "accuracy": 0.85325
+        },
+        "dataset2_ensemble": {
+          "f1": 0.7769488037046566,
+          "precision": 0.971894443252521,
+          "recall": 0.6471428571428571,
+          "accuracy": 0.674875
+        },
+        "combined_ensemble": {
+          "f1": 0.8934010152284264,
+          "precision": 0.9511211485723504,
+          "recall": 0.8422857142857143,
+          "accuracy": 0.824125
+        }
+      }
+    }
+  }
+}

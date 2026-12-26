@@ -1,0 +1,16 @@
+Classification Report for Logistic Regression_D1
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human       0.83      0.09      0.16      1000
+AI-Generated       0.88      1.00      0.94      7000
+
+    accuracy                           0.88      8000
+   macro avg       0.86      0.54      0.55      8000
+weighted avg       0.88      0.88      0.84      8000
+
+
+Confusion Matrix:
+[[  91  909]
+ [  19 6981]]

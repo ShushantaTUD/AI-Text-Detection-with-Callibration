@@ -1,0 +1,95 @@
+================================================================================
+ MULTI-LLM AI TEXT DETECTION EVALUATION REPORT
+================================================================================
+
+SUMMARY TABLE
+--------------------------------------------------------------------------------
+   model  total_samples  accuracy  precision   recall  f1_score  false_negatives      fnr  false_positives  fpr
+DeepSeek           1049  0.816015        1.0 0.816015  0.898688              193 0.183985                0    0
+     GPT            761  0.965834        1.0 0.965834  0.982620               26 0.034166                0    0
+  Gemini            228  0.964912        1.0 0.964912  0.982143                8 0.035088                0    0
+
+RANKING BY FALSE NEGATIVE RATE (Lower is Better)
+--------------------------------------------------------------------------------
+GPT                  | FNR: 0.0342 (3.42%) | FN: 26/761
+Gemini               | FNR: 0.0351 (3.51%) | FN: 8/228
+DeepSeek             | FNR: 0.1840 (18.40%) | FN: 193/1049
+
+🏆 Best (Lowest FNR)   : GPT
+⚠️  Worst (Highest FNR) : DeepSeek
+
+RANKING BY F1-SCORE (Higher is Better)
+--------------------------------------------------------------------------------
+GPT                  | F1: 0.9826
+Gemini               | F1: 0.9821
+DeepSeek             | F1: 0.8987
+
+
+DETAILED ANALYSIS BY MODEL
+================================================================================
+
+DeepSeek
+--------------------------------------------------------------------------------
+Total Samples       : 1049
+Accuracy            : 0.8160
+Precision           : 1.0000
+Recall (TPR)        : 0.8160
+F1-Score            : 0.8987
+Specificity (TNR)   : 0.0000
+
+True Positives (TP) : 856
+True Negatives (TN) : 0
+False Positives (FP): 0
+False Negatives (FN): 193
+
+False Negative Rate : 0.1840 (18.40%)
+False Positive Rate : 0.0000 (0.00%)
+
+Interpretation:
+  - 193 out of 1049 AI-generated texts were incorrectly classified as human-written
+  - Detection missed 18.40% of AI texts from this model
+
+
+GPT
+--------------------------------------------------------------------------------
+Total Samples       : 761
+Accuracy            : 0.9658
+Precision           : 1.0000
+Recall (TPR)        : 0.9658
+F1-Score            : 0.9826
+Specificity (TNR)   : 0.0000
+
+True Positives (TP) : 735
+True Negatives (TN) : 0
+False Positives (FP): 0
+False Negatives (FN): 26
+
+False Negative Rate : 0.0342 (3.42%)
+False Positive Rate : 0.0000 (0.00%)
+
+Interpretation:
+  - 26 out of 761 AI-generated texts were incorrectly classified as human-written
+  - Detection missed 3.42% of AI texts from this model
+
+
+Gemini
+--------------------------------------------------------------------------------
+Total Samples       : 228
+Accuracy            : 0.9649
+Precision           : 1.0000
+Recall (TPR)        : 0.9649
+F1-Score            : 0.9821
+Specificity (TNR)   : 0.0000
+
+True Positives (TP) : 220
+True Negatives (TN) : 0
+False Positives (FP): 0
+False Negatives (FN): 8
+
+False Negative Rate : 0.0351 (3.51%)
+False Positive Rate : 0.0000 (0.00%)
+
+Interpretation:
+  - 8 out of 228 AI-generated texts were incorrectly classified as human-written
+  - Detection missed 3.51% of AI texts from this model
+

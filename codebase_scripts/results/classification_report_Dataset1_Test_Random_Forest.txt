@@ -1,0 +1,16 @@
+Classification Report for Dataset1_Test_Random_Forest
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human       0.96      0.90      0.93      1277
+AI-Generated       0.95      0.98      0.96      2312
+
+    accuracy                           0.95      3589
+   macro avg       0.95      0.94      0.95      3589
+weighted avg       0.95      0.95      0.95      3589
+
+
+Confusion Matrix:
+[[1154  123]
+ [  50 2262]]

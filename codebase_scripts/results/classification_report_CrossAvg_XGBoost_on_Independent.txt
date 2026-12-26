@@ -1,0 +1,16 @@
+Classification Report for CrossAvg_XGBoost_on_Independent
+================================================================================
+
+              precision    recall  f1-score   support
+
+       Human       0.36      0.41      0.38      1000
+AI-Generated       0.91      0.89      0.90      7000
+
+    accuracy                           0.83      8000
+   macro avg       0.64      0.65      0.64      8000
+weighted avg       0.84      0.83      0.84      8000
+
+
+Confusion Matrix:
+[[ 413  587]
+ [ 742 6258]]
