@@ -31,6 +31,10 @@ import xgboost as xgb
 # SHAP
 import shap
 
+from metrics.calibration_metrics import *
+from metrics.proper_scoring_rules import *
+from metrics.common_metrics import *
+
 # Suppress warnings for cleaner output
 warnings.filterwarnings('ignore')
 
@@ -39,6 +43,12 @@ sns.set_style("whitegrid")
 plt.rcParams['figure.dpi'] = 150
 plt.rcParams['savefig.dpi'] = 300
 plt.rcParams['font.size'] = 10
+
+calibration_metrics_to_compute = ["ECE","ECE stable-binning","MCE","RMSCE",
+                                  "classwise-ECE","SCE","ACE",
+                                  "SKCE unbiased-linear","SKCE unbiased-quadratic",
+                                  "top_k_calibration_error","overconfidence_error"]
+proper_scoring_rules_to_compute = ["Brier", "NLL"]
 
 
 class AITextDetectionPipeline:
@@ -109,6 +119,7 @@ class AITextDetectionPipeline:
         self.models = {}
         self.results = []
         self.predictions = {}
+        self.probabilities = {}
         
     def get_readable_feature_names(self):
         """Get list of human-readable feature names in order"""
@@ -201,6 +212,10 @@ class AITextDetectionPipeline:
             # Predict on test data
             y_pred = model.predict(self.X_test)
             self.predictions[model_name] = y_pred
+
+            # Predict probability values associated with the predicted labels
+            probabilities = model.predict_proba(self.X_test)
+            self.probabilities[model_name] = probabilities
             
             # Calculate metrics
             accuracy = accuracy_score(self.y_test, y_pred)
@@ -213,8 +228,17 @@ class AITextDetectionPipeline:
             tn, fp, fn, tp = cm.ravel()
             fpr = fp / (fp + tn) if (fp + tn) > 0 else 0.0
             fnr = fn / (fn + tp) if (fn + tp) > 0 else 0.0
+
+            calibration_metrics = compute_calibration_metrics(probabilities=probabilities,
+                                                              labels=np.asarray(self.y_test),
+                                                              metrics_to_compute=calibration_metrics_to_compute,
+                                                              k=2, n_bins=15, n_bins_classwise_ece=100,
+                                                              gamma_skce_unbiased_linear=1.0,
+                                                              gamma_skce_unbiased_quadratic=1.0)
             
-            # Store results
+            proper_scoring_rules = compute_proper_scoring_rules(probabilities=probabilities, labels=self.y_test, metrics_to_compute=proper_scoring_rules_to_compute, eps=1e-15)
+
+            # Store results, append the calibration-related dictionaries
             self.results.append({
                 'Model': model_name,
                 'Accuracy': accuracy,
@@ -223,16 +247,20 @@ class AITextDetectionPipeline:
                 'F1 Score': f1,
                 'FPR': fpr,
                 'FNR': fnr
-            })
-            
+                , **calibration_metrics
+                , **proper_scoring_rules
+            }
+            )
+
             # Print metrics
-            print(f"\nResults:")
-            print(f"  Accuracy:  {accuracy:.4f}")
-            print(f"  Precision: {precision:.4f}")
-            print(f"  Recall:    {recall:.4f}")
-            print(f"  F1 Score:  {f1:.4f}")
-            print(f"  FPR:       {fpr:.4f}")
-            print(f"  FNR:       {fnr:.4f}")
+            # print(f"\nResults:")
+            # print(f"  Accuracy:  {accuracy:.4f}")
+            # print(f"  Precision: {precision:.4f}")
+            # print(f"  Recall:    {recall:.4f}")
+            # print(f"  F1 Score:  {f1:.4f}")
+            # print(f"  FPR:       {fpr:.4f}")
+            # print(f"  FNR:       {fnr:.4f}")
+            print(f"{self.results}\n")
             
             # Save the model
             model_path = self.output_dir / f"{model_name.replace(' ', '_')}_model.joblib"
@@ -241,7 +269,8 @@ class AITextDetectionPipeline:
         
         # Create results dataframe
         self.results_df = pd.DataFrame(self.results)
-        
+        print(f"self.results_df: {self.results_df}\n")
+
         print("\n" + "=" * 80)
         print("TRAINING COMPLETE - RESULTS SUMMARY")
         print("=" * 80)
@@ -251,7 +280,7 @@ class AITextDetectionPipeline:
         results_path = self.output_dir / "model_results.csv"
         self.results_df.to_csv(results_path, index=False)
         print(f"\nResults saved to: {results_path}")
-        
+
         return self
     
     def plot_confusion_matrices(self):
@@ -907,8 +936,8 @@ def main():
     """Main execution function"""
     
     # File paths - UPDATE THESE TO YOUR ACTUAL PATHS
-    TRAIN_PATH = '/Users/shushanta/Downloads/pan_clef_train.csv'
-    TEST_PATH = '/Users/shushanta/Downloads/pan_clef_test.csv'
+    TRAIN_PATH = '/project/home/p201307/colin_data/pan_clef_train.csv'
+    TEST_PATH = '/project/home/p201307/colin_data/pan_clef_test.csv'
     OUTPUT_DIR = './panclef_model'
     
     # Create and run pipeline
@@ -925,6 +954,7 @@ def main():
     print("FINAL RESULTS SUMMARY")
     print("📊" * 40)
     print("\nModel Performance:")
+
     print(pipeline.results_df.to_string(index=False))
     
     print("\n" + "✅" * 40)
