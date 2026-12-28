@@ -19,5 +19,12 @@ nltk>=3.8.0
 spacy>=3.7.0
 textblob>=0.17.0
 
+# Calibration libraries
+-e git+https://github.c>om/Jonathan-Pearce/calibration-toolbox.git@4048634ffb32d1e24b7bb859bd1be5cf59d7cc3f#egg=calibration_toolbox
+classifier-calibration==0.1.6
+pycalibration@git+https://github.com/devmotion/pycalibration.git@454ce0dd512962994148644211f54934663eefd6
+uncertainty-calibration==0.1.4
+
 # Optional: For better performance
 # scipy>=1.11.0
+

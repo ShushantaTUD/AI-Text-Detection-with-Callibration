@@ -253,13 +253,6 @@ class AITextDetectionPipeline:
             )
 
             # Print metrics
-            # print(f"\nResults:")
-            # print(f"  Accuracy:  {accuracy:.4f}")
-            # print(f"  Precision: {precision:.4f}")
-            # print(f"  Recall:    {recall:.4f}")
-            # print(f"  F1 Score:  {f1:.4f}")
-            # print(f"  FPR:       {fpr:.4f}")
-            # print(f"  FNR:       {fnr:.4f}")
             print(f"{self.results}\n")
             
             # Save the model
